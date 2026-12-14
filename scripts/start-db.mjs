@@ -6,6 +6,7 @@
  *
  * Data lives in ./var/pgdata. The server listens on 127.0.0.1:5433.
  */
+import "dotenv/config";
 import EmbeddedPostgres from "embedded-postgres";
 import { mkdirSync, existsSync } from "node:fs";
 import { dirname, resolve } from "node:path";

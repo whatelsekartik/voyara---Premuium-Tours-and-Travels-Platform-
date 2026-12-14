@@ -2,12 +2,12 @@ import { NextResponse, type NextRequest } from "next/server";
 import { jwtVerify } from "jose";
 
 /**
- * Session continuity middleware.
+ * Session continuity proxy.
  *
  * The app may be viewed from contexts where cookies do not survive (preview
  * embedded in a cross-site iframe, proxies that drop Set-Cookie, browsers
  * blocking third-party cookies). The client therefore appends the signed
- * session JWT as `?t=` on post-login and in-app navigations. This middleware:
+ * session JWT as `?t=` on post-login and in-app navigations. This proxy:
  *
  *  1. verifies `?t=` and injects it as the `x-session-token` request header
  *     so server components / route handlers authenticate without a cookie;
@@ -22,7 +22,7 @@ import { jwtVerify } from "jose";
 const COOKIE = "voyara_session";
 const TTL_SECONDS = 60 * 60 * 24 * 7;
 
-export async function middleware(req: NextRequest) {
+export async function proxy(req: NextRequest) {
   const t = req.nextUrl.searchParams.get("t");
   if (t) {
     try {

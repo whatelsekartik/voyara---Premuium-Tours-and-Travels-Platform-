@@ -1,0 +1,3618 @@
+{
+  "generatedAt": "2026-12-14T16:55:58.517Z",
+  "destinations": [
+    {
+      "id": "cmxniki21000vwlnz09lkr222",
+      "name": "Bali",
+      "slug": "bali",
+      "tagline": "Island of the gods",
+      "city": "Denpasar",
+      "state": "Bali",
+      "country": "Indonesia",
+      "latitude": -8.4095,
+      "longitude": 115.1889,
+      "description": "Terraced rice fields, temple processions, reef breaks and design-led villas — Bali balances spiritual ritual with barefoot luxury.",
+      "overview": "Bali's south (Seminyak, Canggu, Uluwatu) is surf, beach clubs and sunset temples on lava cliffs; Ubud inland is jungle, rice terraces and craft villages; the east (Amed, Nusa Penida) is coral and manta rays. Ceremonies punctuate daily life — every traveller passes at least one gamelan procession.",
+      "bestTimeToVisit": "April to October is the dry season; July–August is coolest and busiest.",
+      "thingsToDo": [
+        "Tegallalang rice terrace walk",
+        "Uluwatu temple & Kecak fire dance",
+        "Snorkel Nusa Penida",
+        "Mount Batur sunrise trek",
+        "Ubud market & silver workshop",
+        "Surf lesson in Canggu"
+      ],
+      "attractions": [
+        {
+          "name": "Uluwatu Temple",
+          "note": "Cliff-top sea temple, Kecak at dusk"
+        },
+        {
+          "name": "Tegallalang",
+          "note": "Iconic terraced paddies"
+        },
+        {
+          "name": "Tirta Empul",
+          "note": "Purification water temple"
+        },
+        {
+          "name": "Nusa Penida",
+          "note": "Kelingking & manta points"
+        },
+        {
+          "name": "Mount Batur",
+          "note": "Sunrise volcano hike"
+        }
+      ],
+      "travelInfo": {
+        "airport": "Ngurah Rai (DPS)",
+        "railway": "None — road transfer standard",
+        "currency": "Indonesian Rupiah (Rp)",
+        "language": "Balinese, Indonesian, English",
+        "howToReach": "Direct international flights to Ngurah Rai (DPS); visas on arrival for most nationalities.",
+        "localTransport": "Grab/Gojek, private drivers, scooters"
+      },
+      "priceFrom": 39999,
+      "type": "ISLAND",
+      "tags": [
+        "beach",
+        "temples",
+        "rice fields",
+        "luxury villas"
+      ],
+      "featured": true,
+      "published": true,
+      "rating": 5,
+      "reviewCount": 1,
+      "createdAt": "2026-12-14T16:55:38.857Z",
+      "updatedAt": "2026-12-14T16:55:39.876Z",
+      "images": [
+        {
+          "id": "cmxniki22000wwlnzpr8doopt",
+          "destinationId": "cmxniki21000vwlnz09lkr222",
+          "url": "/images/dest-bali.jpg",
+          "alt": "Bali — Island of the gods",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki22000xwlnzdwbpzclq",
+          "destinationId": "cmxniki21000vwlnz09lkr222",
+          "url": "/images/gallery-coast.jpg",
+          "alt": "Bali travel photograph",
+          "sortOrder": 1
+        }
+      ]
+    },
+    {
+      "id": "cmxniki11000jwlnzygepxwjv",
+      "name": "Ladakh",
+      "slug": "ladakh",
+      "tagline": "Roof of the world",
+      "city": "Leh",
+      "state": "Ladakh",
+      "country": "India",
+      "latitude": 34.1526,
+      "longitude": 77.5771,
+      "description": "A high-altitude desert of cobalt skies, whitewashed monasteries and passes above 5,000 m — Ladakh is India's most cinematic adventure frontier.",
+      "overview": "Ladakh is a trans-Himalayan plateau averaging 3,500 m: Pangong's impossible blues, Nubra's double-humped camels, and the magnetic-hill roads to Kargil. Leh's palace and monasteries (Thiksey, Hemis, Diskit) anchor the culture, while the Manali–Leh and Srinagar–Leh highways remain two of the world's great road trips.",
+      "bestTimeToVisit": "May to September for clear passes and open roads; December to February for frozen lakes and winter festivals.",
+      "thingsToDo": [
+        "Pangong Tso overnight camp",
+        "Nubra Valley via Khardung La",
+        "Monastery circuit (Thiksey, Hemis)",
+        "Chang La & Tso Moriri",
+        "River rafting on the Zanskar",
+        "Stargazing at Hanle"
+      ],
+      "attractions": [
+        {
+          "name": "Pangong Tso",
+          "note": "120 km endorser lake, colour-shifting blue"
+        },
+        {
+          "name": "Khardung La",
+          "note": "5,359 m pass gateway to Nubra"
+        },
+        {
+          "name": "Thiksey Monastery",
+          "note": "12-storey gompa, 'mini Potala'"
+        },
+        {
+          "name": "Nubra Valley",
+          "note": "Sand dunes and Bactrian camels"
+        },
+        {
+          "name": "Magnetic Hill",
+          "note": "The road that defies gravity"
+        }
+      ],
+      "travelInfo": {
+        "airport": "Leh (IXL)",
+        "railway": "None — nearest rail is Jammu/Pathankot",
+        "currency": "Indian Rupee (₹)",
+        "language": "Ladakhi, Hindi, English",
+        "howToReach": "Fly direct to Leh; or road-trip the Srinagar–Leh (via Kargil) or Manali–Leh highways.",
+        "localTransport": "Shared taxis are the standard"
+      },
+      "priceFrom": 29999,
+      "type": "ADVENTURE",
+      "tags": [
+        "road trip",
+        "high altitude",
+        "monasteries",
+        "camping"
+      ],
+      "featured": true,
+      "published": true,
+      "rating": 5,
+      "reviewCount": 1,
+      "createdAt": "2026-12-14T16:55:38.821Z",
+      "updatedAt": "2026-12-14T16:55:39.861Z",
+      "images": [
+        {
+          "id": "cmxniki12000kwlnziwdpbi4z",
+          "destinationId": "cmxniki11000jwlnzygepxwjv",
+          "url": "/images/dest-ladakh.jpg",
+          "alt": "Ladakh — Roof of the world",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki12000lwlnzulw191z9",
+          "destinationId": "cmxniki11000jwlnzygepxwjv",
+          "url": "/images/pkg-trek.jpg",
+          "alt": "Ladakh travel photograph",
+          "sortOrder": 1
+        }
+      ]
+    },
+    {
+      "id": "cmxniki1h000pwlnz6n99ogri",
+      "name": "Jaipur",
+      "slug": "jaipur",
+      "tagline": "The Pink City",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "latitude": 26.9124,
+      "longitude": 75.7873,
+      "description": "Rose-pink bazaars, astronomical instruments and hilltop forts — Jaipur is Rajasthan's grand, walkable introduction to royal India.",
+      "overview": "Founded in 1727 by Maharaja Sawai Jai Singh II, Jaipur's walled city is a grid of rose-coloured facades, jewellers and block-printers. The Amber Fort crowns the ridge beyond, the Jantar Mantar observatory turns geometry into sculpture, and Nahargarh watches the city glow at dusk. Together with Delhi and Agra it forms the Golden Triangle.",
+      "bestTimeToVisit": "October to March for cool, clear days; avoid May–June when temperatures pass 40 °C.",
+      "thingsToDo": [
+        "Amber Fort at sunrise",
+        "City Palace & royal textiles",
+        "Jantar Mantar observatory",
+        "Hawa Mahal photo stop",
+        "Johari Bazaar shopping",
+        "Nahargarh sunset dinner"
+      ],
+      "attractions": [
+        {
+          "name": "Amber Fort",
+          "note": "Mirror-work halls above Maota Lake"
+        },
+        {
+          "name": "Hawa Mahal",
+          "note": "953-window palace façade"
+        },
+        {
+          "name": "City Palace",
+          "note": "Still-royal complex in the old city"
+        },
+        {
+          "name": "Jantar Mantar",
+          "note": "UNESCO astronomical instruments"
+        },
+        {
+          "name": "Nahargarh Fort",
+          "note": "Panoramic sunset over the pink city"
+        }
+      ],
+      "travelInfo": {
+        "airport": "Jaipur (JAI)",
+        "railway": "Jaipur Junction",
+        "currency": "Indian Rupee (₹)",
+        "language": "Hindi, Rajasthani, English",
+        "howToReach": "Direct flights and the Delhi–Jaipur Vande Bharat (4 hrs); part of the Golden Triangle circuit.",
+        "localTransport": "Taxis, autos, e-rickshaws in the old city"
+      },
+      "priceFrom": 11999,
+      "type": "HERITAGE",
+      "tags": [
+        "forts",
+        "palaces",
+        "markets",
+        "golden triangle"
+      ],
+      "featured": true,
+      "published": true,
+      "rating": 5,
+      "reviewCount": 1,
+      "createdAt": "2026-12-14T16:55:38.837Z",
+      "updatedAt": "2026-12-14T16:55:39.869Z",
+      "images": [
+        {
+          "id": "cmxniki1i000qwlnz3irvpbum",
+          "destinationId": "cmxniki1h000pwlnz6n99ogri",
+          "url": "/images/dest-jaipur.jpg",
+          "alt": "Jaipur — The Pink City",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki1i000rwlnzmdr2m934",
+          "destinationId": "cmxniki1h000pwlnz6n99ogri",
+          "url": "/images/pkg-heritage.jpg",
+          "alt": "Jaipur travel photograph",
+          "sortOrder": 1
+        }
+      ]
+    },
+    {
+      "id": "cmxniki0p000gwlnz95izb3xz",
+      "name": "Kashmir",
+      "slug": "kashmir",
+      "tagline": "Paradise, folded into valleys",
+      "city": "Srinagar",
+      "state": "Jammu & Kashmir",
+      "country": "India",
+      "latitude": 34.0837,
+      "longitude": 74.7973,
+      "description": "Shikaras gliding across Dal Lake, Mughal gardens in bloom, saffron fields and the snowline of Gulmarg — Kashmir is a slow, luminous classic.",
+      "overview": "The Kashmir Valley is ringed by the Pir Panjal and Zabarwan ranges. Srinagar's Dal Lake and its houseboats, the terraced Mughal gardens, and the meadows of Gulmarg and Pahalgam define the classic circuit, with Dayara and Tosa Maidan for those who want to walk further from the crowd.",
+      "bestTimeToVisit": "March to early May for tulips and blossom; June to August for alpine meadows; December to March for Gulmarg's powder snow.",
+      "thingsToDo": [
+        "Shikara ride on Dal Lake",
+        "Gulmarg gondola to Apharwat",
+        "Mughal garden strolls",
+        "Pahalgam valley day trips",
+        "Saffron fields of Pampore",
+        "Snow tubing & skiing"
+      ],
+      "attractions": [
+        {
+          "name": "Dal Lake",
+          "note": "Houseboats, shikaras and floating markets"
+        },
+        {
+          "name": "Gulmarg",
+          "note": "Asia's highest gondola ski area"
+        },
+        {
+          "name": "Mughal Gardens",
+          "note": "Shalimar, Nishat & Chashm-e-Shahi"
+        },
+        {
+          "name": "Pahalgam",
+          "note": "Betaab Valley & Lidder river"
+        },
+        {
+          "name": "Shankaracharya Temple",
+          "note": "Hilltop shrine over Srinagar"
+        }
+      ],
+      "travelInfo": {
+        "airport": "Srinagar (SXR)",
+        "railway": "Jammu Tawi (290 km)",
+        "currency": "Indian Rupee (₹)",
+        "language": "Kashmiri, Urdu, Hindi, English",
+        "howToReach": "Direct flights to Srinagar from Delhi, Mumbai and Bengaluru; road via Jammu (8–10 hrs).",
+        "localTransport": "Taxis, shikaras, shared cabs"
+      },
+      "priceFrom": 24999,
+      "type": "MOUNTAIN",
+      "tags": [
+        "lakes",
+        "snow",
+        "romance",
+        "gardens"
+      ],
+      "featured": true,
+      "published": true,
+      "rating": 5,
+      "reviewCount": 1,
+      "createdAt": "2026-12-14T16:55:38.809Z",
+      "updatedAt": "2026-12-14T16:55:39.857Z",
+      "images": [
+        {
+          "id": "cmxniki0q000hwlnzp96w28k3",
+          "destinationId": "cmxniki0p000gwlnz95izb3xz",
+          "url": "/images/dest-kashmir.jpg",
+          "alt": "Kashmir — Paradise, folded into valleys",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki0q000iwlnz04k1eb0s",
+          "destinationId": "cmxniki0p000gwlnz95izb3xz",
+          "url": "/images/gallery-mountain.jpg",
+          "alt": "Kashmir travel photograph",
+          "sortOrder": 1
+        }
+      ]
+    },
+    {
+      "id": "cmxniki04000awlnzrkcp13cu",
+      "name": "Goa",
+      "slug": "goa",
+      "tagline": "Sun, sand and sauntering",
+      "city": "Panaji",
+      "state": "Goa",
+      "country": "India",
+      "latitude": 15.2993,
+      "longitude": 74.124,
+      "description": "India's smallest state packs 100+ kilometres of coastline — from the party belts of Baga and Calangute to the quiet coves of South Goa, backed by Portuguese quarters, spice farms and Sunday flea markets.",
+      "overview": "Goa runs north to south along the Konkan coast: the north is lively, with beach shacks, water sports and Saturday-night markets; the south is slower — Palolem's crescent bay, Agonda's turtles, and the UNESCO old quarter of Fontainhas in Panaji. Inland, the Basilica of Bom Jesus, Dudhsagar Falls and Portuguese-era villas complete the picture.",
+      "bestTimeToVisit": "October to March for dry days and warm seas; June to September is monsoon green and dramatically empty.",
+      "thingsToDo": [
+        "Sunset cruise on the Mandovi",
+        "Dudhsagar Falls jeep trail",
+        "Old Goa heritage walk",
+        "Snorkelling at Grande Island",
+        "Saturday Night Market at Arpora",
+        "South Goa beach-hopping"
+      ],
+      "attractions": [
+        {
+          "name": "Baga & Calangute",
+          "note": "The classic north Goa beach belt"
+        },
+        {
+          "name": "Basilica of Bom Jesus",
+          "note": "UNESCO listed 16th-century church"
+        },
+        {
+          "name": "Dudhsagar Falls",
+          "note": "4-tier waterfall on the Goa–Karnataka border"
+        },
+        {
+          "name": "Palolem Beach",
+          "note": "Quiet crescent bay in the south"
+        },
+        {
+          "name": "Fontainhas",
+          "note": "Latin Quarter of Panaji"
+        }
+      ],
+      "travelInfo": {
+        "airport": "Goa International (GOI)",
+        "railway": "Madgaon & Vasco da Gama",
+        "currency": "Indian Rupee (₹)",
+        "language": "Konkani, Marathi, Hindi, English",
+        "howToReach": "Direct flights to Goa (Dabolim/Mopa) from all major Indian cities; Konkan Railway runs along the coast.",
+        "localTransport": "Taxis, scooters on rent, Kadamba buses"
+      },
+      "priceFrom": 9999,
+      "type": "BEACH",
+      "tags": [
+        "beach",
+        "nightlife",
+        "heritage",
+        "food"
+      ],
+      "featured": true,
+      "published": true,
+      "rating": 4,
+      "reviewCount": 1,
+      "createdAt": "2026-12-14T16:55:38.788Z",
+      "updatedAt": "2026-12-14T16:55:39.848Z",
+      "images": [
+        {
+          "id": "cmxniki05000bwlnzkj7bo692",
+          "destinationId": "cmxniki04000awlnzrkcp13cu",
+          "url": "/images/dest-goa.jpg",
+          "alt": "Goa — Sun, sand and sauntering",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki05000cwlnzmrn0zsgy",
+          "destinationId": "cmxniki04000awlnzrkcp13cu",
+          "url": "/images/gallery-coast.jpg",
+          "alt": "Goa travel photograph",
+          "sortOrder": 1
+        }
+      ]
+    },
+    {
+      "id": "cmxniki350014wlnz7rq4zgxt",
+      "name": "Thailand",
+      "slug": "thailand",
+      "tagline": "Smiles, spice and islands",
+      "city": "Phuket",
+      "state": "Phuket",
+      "country": "Thailand",
+      "latitude": 7.8804,
+      "longitude": 98.3923,
+      "description": "Limestone karsts, night markets and island hops — Thailand is Southeast Asia's most effortless holiday.",
+      "overview": "Thailand's south pairs Phuket and Krabi's Andaman beaches with Koh Samui's Gulf side, while Bangkok delivers temple-spiked chaos and some of the world's best street food. Inland, Chiang Mai's hills hold night bazaars, elephant sanctuaries and Lanna cooking schools.",
+      "bestTimeToVisit": "November to February for dry Andaman weather; May to October is greener and cheaper.",
+      "thingsToDo": [
+        "Island-hop to Phi Phi & James Bond Island",
+        "Thai cooking class",
+        "Chatuchak & night markets",
+        "Long-tail boat lagoon tour",
+        "Muay Thai match night",
+        "Elephant sanctuary visit"
+      ],
+      "attractions": [
+        {
+          "name": "Phi Phi Islands",
+          "note": "Maya Bay's limestone amphitheatre"
+        },
+        {
+          "name": "Grand Palace & Wat Pho",
+          "note": "Bangkok's gilded heart"
+        },
+        {
+          "name": "Phang Nga Bay",
+          "note": "Karst islands & floating villages"
+        },
+        {
+          "name": "Chiang Mai Old City",
+          "note": "300 temples within a moat"
+        },
+        {
+          "name": "Wat Arun",
+          "note": "River-of-dawn pagoda at sunset"
+        }
+      ],
+      "travelInfo": {
+        "airport": "Suvarnabhumi (BKM), Phuket (HKT)",
+        "railway": "State Railways & sleeper trains",
+        "currency": "Thai Baht (฿)",
+        "language": "Thai, English (tourist areas)",
+        "howToReach": "Direct flights to Bangkok, Phuket and Samui; domestic hops are cheap and frequent.",
+        "localTransport": "BTS/MRT, Grab, songthaews, ferries"
+      },
+      "priceFrom": 32999,
+      "type": "BEACH",
+      "tags": [
+        "islands",
+        "street food",
+        "value",
+        "nightlife"
+      ],
+      "featured": true,
+      "published": true,
+      "rating": 4,
+      "reviewCount": 1,
+      "createdAt": "2026-12-14T16:55:38.897Z",
+      "updatedAt": "2026-12-14T16:55:39.886Z",
+      "images": [
+        {
+          "id": "cmxniki380015wlnzyt8rajo0",
+          "destinationId": "cmxniki350014wlnz7rq4zgxt",
+          "url": "/images/dest-thailand.jpg",
+          "alt": "Thailand — Smiles, spice and islands",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki380016wlnzhpdbjwwg",
+          "destinationId": "cmxniki350014wlnz7rq4zgxt",
+          "url": "/images/gallery-coast.jpg",
+          "alt": "Thailand travel photograph",
+          "sortOrder": 1
+        }
+      ]
+    },
+    {
+      "id": "cmxniki2f0011wlnzkp11styu",
+      "name": "Japan",
+      "slug": "japan",
+      "tagline": "Tradition at light speed",
+      "city": "Kyoto",
+      "state": "Kyoto",
+      "country": "Japan",
+      "latitude": 35.0116,
+      "longitude": 135.7681,
+      "description": "Lantern-lit alleys, bullet trains and temple gardens — Japan moves between ancient ritual and neon future without missing a beat.",
+      "overview": "The classic first journey threads Tokyo's ordered chaos, Hakone's Fuji views and Kyoto's temples, geisha districts and bamboo groves. Seasonality is everything: cherry blossom in late March–April, maple fire in November, snow monkeys and onsen in winter. The Shinkansen makes the whole corridor feel like one city.",
+      "bestTimeToVisit": "Late March–April for sakura; mid-November for autumn colour; January–February for snow and onsen.",
+      "thingsToDo": [
+        "Fushimi Inari at dawn",
+        "Arashiyama bamboo grove",
+        "Tokyo skybar night views",
+        "Tea ceremony in Gion",
+        "Hakone ropeway & onsen",
+        "Nara day trip deer park"
+      ],
+      "attractions": [
+        {
+          "name": "Fushimi Inari",
+          "note": "Ten thousand vermilion torii gates"
+        },
+        {
+          "name": "Kinkaku-ji",
+          "note": "Golden Pavilion mirrored in a pond"
+        },
+        {
+          "name": "Shibuya Crossing",
+          "note": "The world's busiest intersection"
+        },
+        {
+          "name": "Arashiyama",
+          "note": "Bamboo grove & togetsukyo bridge"
+        },
+        {
+          "name": "Nara",
+          "note": "Todai-ji's great Buddha & bowing deer"
+        }
+      ],
+      "travelInfo": {
+        "airport": "Tokyo Narita/Haneda, Osaka Kansai",
+        "railway": "JR Shinkansen & local lines",
+        "currency": "Japanese Yen (¥)",
+        "language": "Japanese, English (major cities)",
+        "howToReach": "Fly into Tokyo (NRT/HND) or Osaka (KIX); the Japan Rail Pass covers the Shinkansen corridor.",
+        "localTransport": "Metro, buses, IC cards (Suica/Pasmo)"
+      },
+      "priceFrom": 109999,
+      "type": "CULTURAL",
+      "tags": [
+        "temples",
+        "food",
+        "bullet train",
+        "sakura"
+      ],
+      "featured": true,
+      "published": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-12-14T16:55:38.871Z",
+      "updatedAt": "2026-12-14T16:55:39.883Z",
+      "images": [
+        {
+          "id": "cmxniki2i0012wlnz4c17gbtq",
+          "destinationId": "cmxniki2f0011wlnzkp11styu",
+          "url": "/images/dest-japan.jpg",
+          "alt": "Japan — Tradition at light speed",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki2i0013wlnzd83fc64d",
+          "destinationId": "cmxniki2f0011wlnzkp11styu",
+          "url": "/images/gallery-mountain.jpg",
+          "alt": "Japan travel photograph",
+          "sortOrder": 1
+        }
+      ]
+    },
+    {
+      "id": "cmxniki19000mwlnzl9fkvuyq",
+      "name": "Kerala",
+      "slug": "kerala",
+      "tagline": "Backwaters, spice and slow green",
+      "city": "Kochi",
+      "state": "Kerala",
+      "country": "India",
+      "latitude": 9.9312,
+      "longitude": 76.2673,
+      "description": "From Fort Kochi's Chinese nets to Alleppey's houseboats and Munnar's tea hills, Kerala is a layered, sensory sweep of coast, canal and cardamom country.",
+      "overview": "Kerala's 590 km coastline meets a lattice of lakes, canals and paddy — the backwaters — while the Western Ghats behind produce tea, coffee and spice. Fort Kochi carries Portuguese, Dutch and Jewish layers; the hill station of Munnar rolls with tea gardens; and the state's Ayurvedic tradition gives the whole trip an unmistakable rhythm.",
+      "bestTimeToVisit": "October to March for dry, warm days; June to September for monsoon Ayurveda and green-empty backwaters.",
+      "thingsToDo": [
+        "Overnight houseboat cruise",
+        "Munnar tea garden walk",
+        "Fort Kochi heritage trail",
+        "Kathakali performance",
+        "Ayurvedic spa ritual",
+        "Alleppey canoe village tour"
+      ],
+      "attractions": [
+        {
+          "name": "Alleppey Backwaters",
+          "note": "The 'Venice of the East'"
+        },
+        {
+          "name": "Fort Kochi",
+          "note": "Chinese nets, spice warehouses, cafés"
+        },
+        {
+          "name": "Munnar",
+          "note": "Teal-clad hills & Eravikulam park"
+        },
+        {
+          "name": "Kumarakom",
+          "note": "Bird sanctuary canals"
+        },
+        {
+          "name": "Varkala",
+          "note": "Cliff-top beach in the south"
+        }
+      ],
+      "travelInfo": {
+        "airport": "Kochi (COK)",
+        "railway": "Ernakulam Junction",
+        "currency": "Indian Rupee (₹)",
+        "language": "Malayalam, English, Hindi",
+        "howToReach": "Fly to Kochi or Thiruvananthapuram; the Konkan rail and NH-66 link the coast.",
+        "localTransport": "Taxis, auto-rickshaws, ferries, houseboats"
+      },
+      "priceFrom": 18999,
+      "type": "CULTURAL",
+      "tags": [
+        "backwaters",
+        "houseboat",
+        "tea hills",
+        "wellness"
+      ],
+      "featured": true,
+      "published": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-12-14T16:55:38.829Z",
+      "updatedAt": "2026-12-14T16:55:39.865Z",
+      "images": [
+        {
+          "id": "cmxniki1a000nwlnzdabhgsd9",
+          "destinationId": "cmxniki19000mwlnzl9fkvuyq",
+          "url": "/images/dest-kerala.jpg",
+          "alt": "Kerala — Backwaters, spice and slow green",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki1a000owlnz7kq2he4a",
+          "destinationId": "cmxniki19000mwlnzl9fkvuyq",
+          "url": "/images/gallery-coast.jpg",
+          "alt": "Kerala travel photograph",
+          "sortOrder": 1
+        }
+      ]
+    },
+    {
+      "id": "cmxniki27000ywlnz75s4b6it",
+      "name": "Switzerland",
+      "slug": "switzerland",
+      "tagline": "The Alps, perfected",
+      "city": "Interlaken",
+      "state": "Bern",
+      "country": "Switzerland",
+      "latitude": 46.6863,
+      "longitude": 7.8632,
+      "description": "Glacier lakes, cogwheel trains and chocolate-box villages — Switzerland is the original alpine grand tour.",
+      "overview": "The Bernese Oberland — Interlaken, Lauterbrunnen, Grindelwald — is Switzerland's postcard core: the Eiger, Mönch and Jungfrau massif over emerald valleys. The Glacier Express and GoldenPass lines tie together lakes (Lucerne, Geneva, Brienz) with a rail system so punctual it feels choreographed.",
+      "bestTimeToVisit": "June to September for hiking and lake days; December to March for skiing and Christmas markets.",
+      "thingsToDo": [
+        "Jungfraujoch — Top of Europe",
+        "Glacier Express panorama ride",
+        "Lake Brienz boat cruise",
+        "Grindelwald First cliff walk",
+        "Interlaken adventure sports",
+        "Lucerne old town & Rigi"
+      ],
+      "attractions": [
+        {
+          "name": "Jungfraujoch",
+          "note": "3,454 m Sphinx observatory & ice palace"
+        },
+        {
+          "name": "Lauterbrunnen",
+          "note": "72 waterfalls in a U-shaped valley"
+        },
+        {
+          "name": "Lake Thun & Brienz",
+          "note": "Turquoise glacier lakes"
+        },
+        {
+          "name": "Glacier Express",
+          "note": "8-hour panorama rail to Zermatt"
+        },
+        {
+          "name": "Zermatt",
+          "note": "Car-free village under the Matterhorn"
+        }
+      ],
+      "travelInfo": {
+        "airport": "Zurich (ZRH) / Geneva (GVA)",
+        "railway": "Extensive SBB network",
+        "currency": "Swiss Franc (CHF)",
+        "language": "German, French, Italian, English",
+        "howToReach": "Fly to Zurich or Geneva; Swiss Travel Pass covers trains, boats and most museums.",
+        "localTransport": "Trains, PostBuses, lake steamers"
+      },
+      "priceFrom": 89999,
+      "type": "MOUNTAIN",
+      "tags": [
+        "alps",
+        "trains",
+        "luxury",
+        "skiing"
+      ],
+      "featured": true,
+      "published": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-12-14T16:55:38.863Z",
+      "updatedAt": "2026-12-14T16:55:39.879Z",
+      "images": [
+        {
+          "id": "cmxniki27000zwlnzxnkxc80c",
+          "destinationId": "cmxniki27000ywlnz75s4b6it",
+          "url": "/images/dest-switzerland.jpg",
+          "alt": "Switzerland — The Alps, perfected",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki270010wlnzner72va6",
+          "destinationId": "cmxniki27000ywlnz75s4b6it",
+          "url": "/images/gallery-mountain.jpg",
+          "alt": "Switzerland travel photograph",
+          "sortOrder": 1
+        }
+      ]
+    },
+    {
+      "id": "cmxnikhzw0007wlnz2wuy1euw",
+      "name": "Manali",
+      "slug": "manali",
+      "tagline": "Where the Himalayas begin",
+      "city": "Manali",
+      "state": "Himachal Pradesh",
+      "country": "India",
+      "latitude": 32.2396,
+      "longitude": 77.1887,
+      "description": "Cradled in the Beas River valley, Manali is a year-round Himalayan escape — apple orchards and cedar forests in summer, powder snow and roaring fires in winter. It is the gateway to Solang, Rohtang and the wider Lahaul country.",
+      "overview": "Manali sits at 2,050 m in Himachal's Kullu district, where the Kullu valley meets the roaring Beas. Old Manali's slate-roofed cottages and cafés give way to pine forest, while New Manali buzzes with markets and riverside promenades. Beyond town, the Solang Valley, Rohtang Pass and the desert-spill of Lahaul offer everything from paragliding to high-altitude trekking.",
+      "bestTimeToVisit": "March to June for pleasant days and treks; December to February for snow. The monsoon (July–September) is lush but brings landslides on hill roads.",
+      "thingsToDo": [
+        "Solang Valley paragliding & zorbing",
+        "Rohtang Pass snow excursion",
+        "Trek to Beas Kund",
+        "Old Manali café hopping",
+        "Hidimba Devi Temple & cedar groves",
+        "Mountain biking to Naggar"
+      ],
+      "attractions": [
+        {
+          "name": "Solang Valley",
+          "note": "Gondola, paragliding and winter ski slopes"
+        },
+        {
+          "name": "Rohtang Pass",
+          "note": "3,978 m gateway to Lahaul — permit required"
+        },
+        {
+          "name": "Hidimba Devi Temple",
+          "note": "16th-century cave temple in cedar forest"
+        },
+        {
+          "name": "Old Manali",
+          "note": "Stone bridges, trout and bohemian cafés"
+        },
+        {
+          "name": "Jogini Waterfall",
+          "note": "Short forest hike above Old Manali"
+        }
+      ],
+      "travelInfo": {
+        "airport": "Kullu–Manali (Bhuntar), 50 km",
+        "railway": "Joginder Nagar (narrow gauge), 140 km",
+        "currency": "Indian Rupee (₹)",
+        "language": "Hindi, Pahari, English",
+        "howToReach": "Overnight Volvo buses from Delhi (12–14 hrs); the nearest airport is 50 km away.",
+        "localTransport": "Taxis, rented bikes and local buses"
+      },
+      "priceFrom": 7999,
+      "type": "HILL_STATION",
+      "tags": [
+        "mountains",
+        "snow",
+        "adventure",
+        "cafés"
+      ],
+      "featured": true,
+      "published": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-12-14T16:55:38.780Z",
+      "updatedAt": "2026-12-14T16:55:39.844Z",
+      "images": [
+        {
+          "id": "cmxnikhzy0008wlnz5s19eut1",
+          "destinationId": "cmxnikhzw0007wlnz2wuy1euw",
+          "url": "/images/dest-manali.jpg",
+          "alt": "Manali — Where the Himalayas begin",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxnikhzy0009wlnzzhtqzpuq",
+          "destinationId": "cmxnikhzw0007wlnz2wuy1euw",
+          "url": "/images/gallery-mountain.jpg",
+          "alt": "Manali travel photograph",
+          "sortOrder": 1
+        }
+      ]
+    },
+    {
+      "id": "cmxniki0a000dwlnzdwlnpeao",
+      "name": "Lonavala",
+      "slug": "lonavala",
+      "tagline": "The Western Ghats at your doorstep",
+      "city": "Lonavala",
+      "state": "Maharashtra",
+      "country": "India",
+      "latitude": 18.7498,
+      "longitude": 73.4072,
+      "description": "Two hours from Mumbai and Pune, Lonavala is Maharashtra's favourite hill station — misty ghats, waterfalls in the monsoon, bhaja caves, chikki and viewpoints that light up at sunset.",
+      "overview": "Lonavala sits on the Sahyadri plateau between Mumbai and Pune at about 625 m. The region is famous for its monsoon waterfalls, ancient rock-cut Buddhist caves at Bhaja and Karla, and the cliff-edge Rajmachi fort trek. Between Pune and Lonavala, the expressway cuts through some of the Ghats' most dramatic scenery.",
+      "bestTimeToVisit": "June to September for waterfalls and mist; October to February for clear skies and fort treks.",
+      "thingsToDo": [
+        "Bhaja & Karla cave exploration",
+        "Rajmachi night trek",
+        "Tiger's Leap sunset point",
+        "Monsoon waterfall hopping",
+        "Pawna Lake camping",
+        "Chikki & fudge tasting"
+      ],
+      "attractions": [
+        {
+          "name": "Bhaja Caves",
+          "note": "2nd-century Buddhist rock-cut caves"
+        },
+        {
+          "name": "Tiger's Leap",
+          "note": "Sheer cliff viewpoint over the valley"
+        },
+        {
+          "name": "Rajmachi Fort",
+          "note": "Twin-fort ridge trek, 15 km"
+        },
+        {
+          "name": "Pawna Lake",
+          "note": "Lakeside camping and kayaking"
+        },
+        {
+          "name": "Karla Caves",
+          "note": "Great chaitya hall, 1st century BCE"
+        }
+      ],
+      "travelInfo": {
+        "airport": "Mumbai (BOM), 83 km",
+        "railway": "Lonavala junction (CR main line)",
+        "currency": "Indian Rupee (₹)",
+        "language": "Marathi, Hindi, English",
+        "howToReach": "Mumbai–Pune expressway (2 hrs); frequent local trains from both cities.",
+        "localTransport": "Taxis, autos, rented two-wheelers"
+      },
+      "priceFrom": 4999,
+      "type": "HILL_STATION",
+      "tags": [
+        "weekend",
+        "monsoon",
+        "trekking",
+        "caves"
+      ],
+      "featured": false,
+      "published": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-12-14T16:55:38.794Z",
+      "updatedAt": "2026-12-14T16:55:39.852Z",
+      "images": [
+        {
+          "id": "cmxniki0a000ewlnz2z2ab7zx",
+          "destinationId": "cmxniki0a000dwlnzdwlnpeao",
+          "url": "/images/dest-lonavala.jpg",
+          "alt": "Lonavala — The Western Ghats at your doorstep",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki0a000fwlnztl1tobs3",
+          "destinationId": "cmxniki0a000dwlnzdwlnpeao",
+          "url": "/images/gallery-mountain.jpg",
+          "alt": "Lonavala travel photograph",
+          "sortOrder": 1
+        }
+      ]
+    },
+    {
+      "id": "cmxniki1t000swlnzmdssr3tp",
+      "name": "Rishikesh",
+      "slug": "rishikesh",
+      "tagline": "Yoga capital of the world",
+      "city": "Rishikesh",
+      "state": "Uttarakhand",
+      "country": "India",
+      "latitude": 30.0869,
+      "longitude": 78.2676,
+      "description": "Where the Ganges leaves the mountains — riverside ghats, evening Ganga aarti, rapids for rafting and forest trails for those who walk upward.",
+      "overview": "Rishikesh sits where the Ganga breaks out of the Himalayan foothills. Laxman Jhula and Ram Jhula link the two banks, ashrams run from dawn yoga to silent retreat, and the season (Sept–June) fills the upper river with white-water runs. Twenty-four kilometres north, the road to Devprayag passes waterfalls and café stops.",
+      "bestTimeToVisit": "September to November and February to May for rafting and clear days; the monsoon closes the river.",
+      "thingsToDo": [
+        "White-water rafting (Grade II–III)",
+        "Sunset Ganga aarti at Parmarth",
+        "Cliff-jumping & rappelling",
+        "Sunrise yoga session",
+        "Neer Garh waterfall hike",
+        "Bungee jump at Mohan Chatti"
+      ],
+      "attractions": [
+        {
+          "name": "Laxman Jhula",
+          "note": "Iconic suspension bridge"
+        },
+        {
+          "name": "Parmarth Niketan",
+          "note": "Ashram & evening aarti"
+        },
+        {
+          "name": "Beatles Ashram",
+          "note": "Chaurasi Kutiya meditation cells"
+        },
+        {
+          "name": "Neer Garh",
+          "note": "Two-tier forest waterfall"
+        },
+        {
+          "name": "Shivpuri",
+          "note": "Rafting put-in point"
+        }
+      ],
+      "travelInfo": {
+        "airport": "Dehradun (DED), 35 km",
+        "railway": "Haridwar Junction",
+        "currency": "Indian Rupee (₹)",
+        "language": "Hindi, Garhwali, English",
+        "howToReach": "Overnight trains/buses to Haridwar, then 20 km by road; Jolly Grant airport is 35 km away.",
+        "localTransport": "Taxis, autos, shared jeeps"
+      },
+      "priceFrom": 8999,
+      "type": "ADVENTURE",
+      "tags": [
+        "rafting",
+        "yoga",
+        "ghats",
+        "bungee"
+      ],
+      "featured": false,
+      "published": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-12-14T16:55:38.849Z",
+      "updatedAt": "2026-12-14T16:55:39.872Z",
+      "images": [
+        {
+          "id": "cmxniki1u000twlnzh4zb5hyk",
+          "destinationId": "cmxniki1t000swlnzmdssr3tp",
+          "url": "/images/dest-rishikesh.jpg",
+          "alt": "Rishikesh — Yoga capital of the world",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki1u000uwlnzoc9d2v8a",
+          "destinationId": "cmxniki1t000swlnzmdssr3tp",
+          "url": "/images/pkg-trek.jpg",
+          "alt": "Rishikesh travel photograph",
+          "sortOrder": 1
+        }
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "id": "cmxniki5s003hwlnzkxmwjd8y",
+      "name": "Kerala Backwaters & Spice Trails",
+      "slug": "kerala-backwaters-spice-trails",
+      "destinationId": "cmxniki19000mwlnzl9fkvuyq",
+      "categoryId": "cmxnikhza0003wlnzq83mc4x6",
+      "shortDescription": "Six days from Fort Kochi's warehouses to Munnar's tea hills and Alleppey's canals.",
+      "description": "The full Kerala sweep: Fort Kochi's Chinese nets and spice lanes, two nights in Munnar's tea country, an overnight houseboat through Alleppey's canals, and a Kathakali evening to close. Slow transfers, generous stays.",
+      "pricePerPerson": 29499,
+      "originalPrice": 33999,
+      "childPrice": 14749,
+      "durationDays": 6,
+      "durationNights": 5,
+      "difficulty": "EASY",
+      "travelStyle": "FAMILY",
+      "includes": [
+        "5 nights (hotel + houseboat)",
+        "Daily breakfast",
+        "Houseboat full-board night",
+        "All transfers",
+        "Kathakali tickets",
+        "Tea factory visit"
+      ],
+      "excludes": [
+        "Flights",
+        "Lunches (except houseboat)",
+        "Ayurvedic treatments",
+        "Boat rides beyond houseboat"
+      ],
+      "accommodation": "Heritage hotel in Fort Kochi (2), resort in Munnar (2), deluxe houseboat (1)",
+      "cancellationPolicy": "Free cancellation up to 30 days before departure (full refund). 15–29 days: 75% refund. 5–14 days: 50% refund. Within 5 days: non-refundable. One free date change permitted with 10+ days' notice.",
+      "minTravellers": 2,
+      "maxTravellers": 10,
+      "seatsTotal": 26,
+      "featured": true,
+      "published": true,
+      "rating": 5,
+      "reviewCount": 1,
+      "createdAt": "2026-12-14T16:55:38.992Z",
+      "updatedAt": "2026-12-14T16:55:39.918Z",
+      "images": [
+        {
+          "id": "cmxniki5t003iwlnzui36ftn8",
+          "packageId": "cmxniki5s003hwlnzkxmwjd8y",
+          "url": "/images/dest-kerala.jpg",
+          "alt": "Kerala Backwaters & Spice Trails",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki5t003jwlnznmh3g79i",
+          "packageId": "cmxniki5s003hwlnzkxmwjd8y",
+          "url": "/images/gallery-coast.jpg",
+          "alt": "Kerala Backwaters & Spice Trails — view 2",
+          "sortOrder": 1
+        }
+      ],
+      "itinerary": [
+        {
+          "id": "cmxniki5u003kwlnz9utitdzj",
+          "packageId": "cmxniki5s003hwlnzkxmwjd8y",
+          "dayNumber": 1,
+          "title": "Arrive Kochi — heritage evening",
+          "description": "Transfer to Fort Kochi, evening Kathakali performance and dinner by the harbour.",
+          "meals": "Dinner",
+          "stay": "Fort Kochi heritage hotel"
+        },
+        {
+          "id": "cmxniki5u003lwlnzzsjnlma0",
+          "packageId": "cmxniki5s003hwlnzkxmwjd8y",
+          "dayNumber": 2,
+          "title": "Fort Kochi walk & spice lanes",
+          "description": "Guided walk: Chinese nets, Mattancherry palace, Jewish quarter and a spice warehouse tasting.",
+          "meals": "Breakfast",
+          "stay": "Fort Kochi heritage hotel"
+        },
+        {
+          "id": "cmxniki5u003mwlnzt2l2c5nr",
+          "packageId": "cmxniki5s003hwlnzkxmwjd8y",
+          "dayNumber": 3,
+          "title": "Drive to Munnar",
+          "description": "Four-hour ghat drive to Munnar via Cheeyappara falls, afternoon at the resort.",
+          "meals": "Breakfast",
+          "stay": "Munnar resort"
+        },
+        {
+          "id": "cmxniki5u003nwlnzjsj5riie",
+          "packageId": "cmxniki5s003hwlnzkxmwjd8y",
+          "dayNumber": 4,
+          "title": "Tea country",
+          "description": "Mattupetty dam, Top Station viewpoint and a guided walk through a working tea factory.",
+          "meals": "Breakfast",
+          "stay": "Munnar resort"
+        },
+        {
+          "id": "cmxniki5u003owlnzugflvwl0",
+          "packageId": "cmxniki5s003hwlnzkxmwjd8y",
+          "dayNumber": 5,
+          "title": "Alleppey houseboat",
+          "description": "Descend to Alleppey and board a private kettuvallam — lunch, tea, sunset and dinner served on board as the canals slide past.",
+          "meals": "Breakfast, Lunch, Dinner",
+          "stay": "Houseboat"
+        },
+        {
+          "id": "cmxniki5u003pwlnzhgpfjhn8",
+          "packageId": "cmxniki5s003hwlnzkxmwjd8y",
+          "dayNumber": 6,
+          "title": "Coir villages & departure",
+          "description": "Morning disembark for a coir-village canoe, then transfer to Kochi airport.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        }
+      ],
+      "dates": [
+        {
+          "id": "cmxniki5u003qwlnz84j9tbxu",
+          "packageId": "cmxniki5s003hwlnzkxmwjd8y",
+          "date": "2026-12-25T10:00:00.000Z",
+          "seatsTotal": 26,
+          "seatsBooked": 11,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki5u003rwlnz5grcdm47",
+          "packageId": "cmxniki5s003hwlnzkxmwjd8y",
+          "date": "2027-01-08T10:00:00.000Z",
+          "seatsTotal": 26,
+          "seatsBooked": 5,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki5u003swlnzlo955fu1",
+          "packageId": "cmxniki5s003hwlnzkxmwjd8y",
+          "date": "2027-01-22T10:00:00.000Z",
+          "seatsTotal": 26,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki5u003twlnz66wagx8k",
+          "packageId": "cmxniki5s003hwlnzkxmwjd8y",
+          "date": "2027-02-19T10:00:00.000Z",
+          "seatsTotal": 26,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        }
+      ],
+      "destination": {
+        "name": "Kerala",
+        "slug": "kerala",
+        "city": "Kochi",
+        "country": "India"
+      },
+      "category": {
+        "name": "Family Holidays",
+        "slug": "family-holidays"
+      }
+    },
+    {
+      "id": "cmxniki7o005iwlnz1jbdgtc0",
+      "name": "Japan Sakura & Temple Trail",
+      "slug": "japan-sakura-temple-trail",
+      "destinationId": "cmxniki2f0011wlnzkp11styu",
+      "categoryId": "cmxnikhz80002wlnz9drrt96f",
+      "shortDescription": "Eight days from Tokyo's crossings to Kyoto's torii gates, by bullet train.",
+      "description": "The first-timer's Japan, done properly: Tokyo's ordered chaos and Shibuya night, an Hakone hot-spring stop under Fuji, then Kyoto and Nara — Fushimi Inari at dawn, Arashiyama's bamboo and a tea ceremony in Gion. Rail pass and pocket Wi-Fi included.",
+      "pricePerPerson": 149999,
+      "originalPrice": 169999,
+      "childPrice": 112499,
+      "durationDays": 8,
+      "durationNights": 7,
+      "difficulty": "EASY",
+      "travelStyle": "COUPLE",
+      "includes": [
+        "7 nights hotel",
+        "Daily breakfast",
+        "7-day Japan Rail Pass",
+        "Nara day trip",
+        "Tea ceremony experience",
+        "Pocket Wi-Fi & airport transfers"
+      ],
+      "excludes": [
+        "International flights",
+        "Visa (if applicable)",
+        "Lunches & dinners",
+        "Metro top-ups outside pass"
+      ],
+      "accommodation": "3–4★ hotels in Tokyo (3), Hakone ryokan (1), Kyoto (3)",
+      "cancellationPolicy": "Cancellations 45+ days before departure receive a 90% refund. 20–44 days: 50% refund. Under 20 days: non-refundable. Date changes are subject to inventory and a ₹2,000 amendment fee.",
+      "minTravellers": 2,
+      "maxTravellers": 8,
+      "seatsTotal": 18,
+      "featured": true,
+      "published": true,
+      "rating": 5,
+      "reviewCount": 1,
+      "createdAt": "2026-12-14T16:55:39.060Z",
+      "updatedAt": "2026-12-14T16:55:39.938Z",
+      "images": [
+        {
+          "id": "cmxniki7o005jwlnzs4u10lk9",
+          "packageId": "cmxniki7o005iwlnz1jbdgtc0",
+          "url": "/images/dest-japan.jpg",
+          "alt": "Japan Sakura & Temple Trail",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki7p005kwlnzdf0xc8b4",
+          "packageId": "cmxniki7o005iwlnz1jbdgtc0",
+          "url": "/images/gallery-mountain.jpg",
+          "alt": "Japan Sakura & Temple Trail — view 2",
+          "sortOrder": 1
+        }
+      ],
+      "itinerary": [
+        {
+          "id": "cmxniki7p005lwlnzlmtz36wd",
+          "packageId": "cmxniki7o005iwlnz1jbdgtc0",
+          "dayNumber": 1,
+          "title": "Arrive Tokyo",
+          "description": "Airport Express to the hotel, evening in Shinjuku's neon canyon.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki7p005mwlnz092s8u8m",
+          "packageId": "cmxniki7o005iwlnz1jbdgtc0",
+          "dayNumber": 2,
+          "title": "Tokyo old & new",
+          "description": "Meiji Shrine, Harajuku, Asakusa's Senso-ji and a Skytree night view.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki7p005nwlnz6c4t0l4u",
+          "packageId": "cmxniki7o005iwlnz1jbdgtc0",
+          "dayNumber": 3,
+          "title": "Hakone & Fuji views",
+          "description": "Romancecar to Hakone, ropeway over the volcanic valley, onsen ryokan night.",
+          "meals": "Breakfast, Dinner",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki7p005owlnzlotcd5zw",
+          "packageId": "cmxniki7o005iwlnz1jbdgtc0",
+          "dayNumber": 4,
+          "title": "Bullet train to Kyoto",
+          "description": "Shinkansen west, afternoon at Fushimi Inari's thousand torii gates.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki7p005pwlnzv8dk5axm",
+          "packageId": "cmxniki7o005iwlnz1jbdgtc0",
+          "dayNumber": 5,
+          "title": "Arashiyama & Gion",
+          "description": "Bamboo grove, monkey park, evening tea ceremony in Gion's lanes.",
+          "meals": "Breakfast, Tea",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki7p005qwlnzqwyq3qsp",
+          "packageId": "cmxniki7o005iwlnz1jbdgtc0",
+          "dayNumber": 6,
+          "title": "Nara day trip",
+          "description": "45 minutes to Todai-ji's great Buddha and the bowing deer of Nara Park.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki7p005rwlnzwcld3qeb",
+          "packageId": "cmxniki7o005iwlnz1jbdgtc0",
+          "dayNumber": 7,
+          "title": "Kyoto temples & markets",
+          "description": "Kinkaku-ji's gold pavilion, Nishiki market tasting walk, farewell kaiseki dinner.",
+          "meals": "Breakfast, Dinner",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki7p005swlnzcp4yv714",
+          "packageId": "cmxniki7o005iwlnz1jbdgtc0",
+          "dayNumber": 8,
+          "title": "Departure",
+          "description": "Haruka express to Kansai airport.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        }
+      ],
+      "dates": [
+        {
+          "id": "cmxniki7q005twlnzgi5nv4co",
+          "packageId": "cmxniki7o005iwlnz1jbdgtc0",
+          "date": "2027-01-18T10:00:00.000Z",
+          "seatsTotal": 18,
+          "seatsBooked": 6,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki7q005uwlnzlqm5la0f",
+          "packageId": "cmxniki7o005iwlnz1jbdgtc0",
+          "date": "2027-02-01T10:00:00.000Z",
+          "seatsTotal": 18,
+          "seatsBooked": 3,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki7q005vwlnzd55egwsh",
+          "packageId": "cmxniki7o005iwlnz1jbdgtc0",
+          "date": "2027-02-15T10:00:00.000Z",
+          "seatsTotal": 18,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki7q005wwlnzkowrx2ho",
+          "packageId": "cmxniki7o005iwlnz1jbdgtc0",
+          "date": "2027-03-15T10:00:00.000Z",
+          "seatsTotal": 18,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        }
+      ],
+      "destination": {
+        "name": "Japan",
+        "slug": "japan",
+        "city": "Kyoto",
+        "country": "Japan"
+      },
+      "category": {
+        "name": "Heritage & Culture",
+        "slug": "heritage-culture"
+      }
+    },
+    {
+      "id": "cmxniki7a0054wlnz6w0926t8",
+      "name": "Swiss Alps Lake & Rail Classic",
+      "slug": "swiss-alps-lake-rail-classic",
+      "destinationId": "cmxniki27000ywlnz75s4b6it",
+      "categoryId": "cmxnikhza0003wlnzq83mc4x6",
+      "shortDescription": "Seven days of glacier lakes, cogwheel trains and the Jungfrau massif.",
+      "description": "The grand tour in miniature: Lucerne's lake and lions, a lake cruiser to Brienz, two full days in the Jungfrau region (Jungfraujoch and Grindelwald First), and the Glacier Express panorama ride — all by rail with a Swiss Travel Pass.",
+      "pricePerPerson": 124999,
+      "originalPrice": 139999,
+      "childPrice": 93749,
+      "durationDays": 7,
+      "durationNights": 6,
+      "difficulty": "EASY",
+      "travelStyle": "FAMILY",
+      "includes": [
+        "6 nights 3–4★ hotels",
+        "Daily breakfast",
+        "Swiss Travel Pass (6 days)",
+        "Jungfraujoch excursion",
+        "Glacier Express reserved seats",
+        "Airport rail transfers"
+      ],
+      "excludes": [
+        "International flights",
+        "Lunches & dinners",
+        "Travel insurance",
+        "City taxes (pay locally)"
+      ],
+      "accommodation": "Hotels in Lucerne (2), Interlaken (3) and Zurich (1)",
+      "cancellationPolicy": "Cancellations 45+ days before departure receive a 90% refund. 20–44 days: 50% refund. Under 20 days: non-refundable. Date changes are subject to inventory and a ₹2,000 amendment fee.",
+      "minTravellers": 2,
+      "maxTravellers": 8,
+      "seatsTotal": 20,
+      "featured": true,
+      "published": true,
+      "rating": 4,
+      "reviewCount": 1,
+      "createdAt": "2026-12-14T16:55:39.046Z",
+      "updatedAt": "2026-12-14T16:55:39.934Z",
+      "images": [
+        {
+          "id": "cmxniki7b0055wlnz1i0pxeyd",
+          "packageId": "cmxniki7a0054wlnz6w0926t8",
+          "url": "/images/dest-switzerland.jpg",
+          "alt": "Swiss Alps Lake & Rail Classic",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki7b0056wlnzudwdk3f9",
+          "packageId": "cmxniki7a0054wlnz6w0926t8",
+          "url": "/images/gallery-mountain.jpg",
+          "alt": "Swiss Alps Lake & Rail Classic — view 2",
+          "sortOrder": 1
+        }
+      ],
+      "itinerary": [
+        {
+          "id": "cmxniki7c0057wlnzo6cav3ya",
+          "packageId": "cmxniki7a0054wlnz6w0926t8",
+          "dayNumber": 1,
+          "title": "Arrive Zurich → Lucerne",
+          "description": "Rail transfer to Lucerne, evening walk across the Chapel Bridge.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki7c0058wlnzfzs6zing",
+          "packageId": "cmxniki7a0054wlnz6w0926t8",
+          "dayNumber": 2,
+          "title": "Lucerne & Rigi",
+          "description": "Lion Monument, cogwheel ride to Rigi Kulm for lake-and-alp panoramas.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki7c0059wlnzm5xcz5ti",
+          "packageId": "cmxniki7a0054wlnz6w0926t8",
+          "dayNumber": 3,
+          "title": "Lake Brienz & Interlaken",
+          "description": "Panoramic train to Interlaken via the goldenpass line; lake cruise to Brienz.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki7c005awlnzeu7kbp4i",
+          "packageId": "cmxniki7a0054wlnz6w0926t8",
+          "dayNumber": 4,
+          "title": "Jungfraujoch — Top of Europe",
+          "description": "Train via Kleine Scheidegg to the 3,454 m Sphinx observatory, ice palace and snow plateau.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki7c005bwlnzty6qpmu4",
+          "packageId": "cmxniki7a0054wlnz6w0926t8",
+          "dayNumber": 5,
+          "title": "Grindelwald First",
+          "description": "Cable car to First, cliff walk and the glacial walk; afternoon free in Interlaken.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki7c005cwlnza6ylq47g",
+          "packageId": "cmxniki7a0054wlnz6w0926t8",
+          "dayNumber": 6,
+          "title": "Glacier Express day",
+          "description": "Reserved panorama seats through 91 tunnels and 291 bridges to Zermatt country, return by evening.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki7c005dwlnz5orlkz75",
+          "packageId": "cmxniki7a0054wlnz6w0926t8",
+          "dayNumber": 7,
+          "title": "Zurich & departure",
+          "description": "Morning in Zurich's old town and Bahnhofstrasse, transfer to the airport.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        }
+      ],
+      "dates": [
+        {
+          "id": "cmxniki7d005ewlnzfoldjnix",
+          "packageId": "cmxniki7a0054wlnz6w0926t8",
+          "date": "2027-01-01T10:00:00.000Z",
+          "seatsTotal": 20,
+          "seatsBooked": 7,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki7d005fwlnzg8gbclzm",
+          "packageId": "cmxniki7a0054wlnz6w0926t8",
+          "date": "2027-01-15T10:00:00.000Z",
+          "seatsTotal": 20,
+          "seatsBooked": 4,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki7d005gwlnzzulyehr1",
+          "packageId": "cmxniki7a0054wlnz6w0926t8",
+          "date": "2027-01-29T10:00:00.000Z",
+          "seatsTotal": 20,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki7d005hwlnzfbye1uwj",
+          "packageId": "cmxniki7a0054wlnz6w0926t8",
+          "date": "2027-02-20T10:00:00.000Z",
+          "seatsTotal": 20,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        }
+      ],
+      "destination": {
+        "name": "Switzerland",
+        "slug": "switzerland",
+        "city": "Interlaken",
+        "country": "Switzerland"
+      },
+      "category": {
+        "name": "Family Holidays",
+        "slug": "family-holidays"
+      }
+    },
+    {
+      "id": "cmxniki3e0017wlnzrhdgiv1k",
+      "name": "Manali Snowline Trek & Solang Escape",
+      "slug": "manali-snowline-trek",
+      "destinationId": "cmxnikhzw0007wlnz2wuy1euw",
+      "categoryId": "cmxnikhz20000wlnzwb76b98p",
+      "shortDescription": "Four days of powder, pine forest and Himalayan viewpoints around Solang and Old Manali.",
+      "description": "A compact Himalayan week built for first-time trekkers: acclimatisation walks through cedar forest, a guided snow-line hike above Solang, an evening by the Beas, and a sunrise point most visitors never reach. Small groups, certified mountain leaders and all transfers included.",
+      "pricePerPerson": 18999,
+      "originalPrice": 22999,
+      "childPrice": 9499,
+      "durationDays": 4,
+      "durationNights": 3,
+      "difficulty": "MODERATE",
+      "travelStyle": "FRIENDS",
+      "includes": [
+        "3 nights hotel accommodation",
+        "Daily breakfast & 2 dinners",
+        "All local transfers",
+        "Solang gondola ticket",
+        "Certified trek leader",
+        "First-aid & oxygen kit"
+      ],
+      "excludes": [
+        "Flights to/from Delhi",
+        "Lunches & personal expenses",
+        "Rohtang permit (₹550)",
+        "Travel insurance"
+      ],
+      "accommodation": "3★ boutique hotel in Old Manali (2 nights) + 1 nights Swiss cottage camp near Solang",
+      "cancellationPolicy": "Free cancellation up to 15 days before departure — full refund minus processing fee. 7–14 days: 50% refund. Within 7 days: non-refundable. Date changes allowed once, free of charge, subject to availability.",
+      "minTravellers": 2,
+      "maxTravellers": 12,
+      "seatsTotal": 24,
+      "featured": true,
+      "published": true,
+      "rating": 4,
+      "reviewCount": 1,
+      "createdAt": "2026-12-14T16:55:38.906Z",
+      "updatedAt": "2026-12-14T16:55:39.891Z",
+      "images": [
+        {
+          "id": "cmxniki3f0018wlnztavsskz4",
+          "packageId": "cmxniki3e0017wlnzrhdgiv1k",
+          "url": "/images/pkg-snow.jpg",
+          "alt": "Manali Snowline Trek & Solang Escape",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki3f0019wlnzwapgqiep",
+          "packageId": "cmxniki3e0017wlnzrhdgiv1k",
+          "url": "/images/dest-manali.jpg",
+          "alt": "Manali Snowline Trek & Solang Escape — view 2",
+          "sortOrder": 1
+        }
+      ],
+      "itinerary": [
+        {
+          "id": "cmxniki3g001awlnz5s0f3onw",
+          "packageId": "cmxniki3e0017wlnzrhdgiv1k",
+          "dayNumber": 1,
+          "title": "Arrive Manali — Beas sunset walk",
+          "description": "Meet at Manali bus stand, transfer to Old Manali. Evening free for the mall road and a sunset walk along the Beas. Bonfire briefing with your trek leader.",
+          "meals": "Dinner",
+          "stay": "Old Manali hotel"
+        },
+        {
+          "id": "cmxniki3g001bwlnzxlgylb3l",
+          "packageId": "cmxniki3e0017wlnzrhdgiv1k",
+          "dayNumber": 2,
+          "title": "Solang Valley & snow-line hike",
+          "description": "Drive to Solang (30 mins), gondola to the upper station, then a guided 4 km acclimatised hike to the snow line. Zorbing and ATV time for those who want it.",
+          "meals": "Breakfast, Dinner",
+          "stay": "Solang cottage camp"
+        },
+        {
+          "id": "cmxniki3g001cwlnzj34z3l9l",
+          "packageId": "cmxniki3e0017wlnzrhdgiv1k",
+          "dayNumber": 3,
+          "title": "Jogini waterfall trail & Old Manali",
+          "description": "Morning forest trail to Jogini waterfall (3 km each way), afternoon at leisure — cafés, riverside, or an optional bike ride to Naggar.",
+          "meals": "Breakfast",
+          "stay": "Old Manali hotel"
+        },
+        {
+          "id": "cmxniki3g001dwlnzamo4nm0w",
+          "packageId": "cmxniki3e0017wlnzrhdgiv1k",
+          "dayNumber": 4,
+          "title": "Hidimba temple & departure",
+          "description": "Early visit to Hidimba Devi Temple before the crowds, apple-orchard stop, then transfer for onward journey.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        }
+      ],
+      "dates": [
+        {
+          "id": "cmxniki3g001ewlnz6f3tj5p6",
+          "packageId": "cmxniki3e0017wlnzrhdgiv1k",
+          "date": "2026-12-28T10:00:00.000Z",
+          "seatsTotal": 24,
+          "seatsBooked": 8,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki3g001fwlnz7ujsiyj8",
+          "packageId": "cmxniki3e0017wlnzrhdgiv1k",
+          "date": "2027-01-11T10:00:00.000Z",
+          "seatsTotal": 24,
+          "seatsBooked": 4,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki3g001gwlnzjl1rro4g",
+          "packageId": "cmxniki3e0017wlnzrhdgiv1k",
+          "date": "2027-01-25T10:00:00.000Z",
+          "seatsTotal": 24,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki3g001hwlnzbskqzqx4",
+          "packageId": "cmxniki3e0017wlnzrhdgiv1k",
+          "date": "2027-02-22T10:00:00.000Z",
+          "seatsTotal": 24,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        }
+      ],
+      "destination": {
+        "name": "Manali",
+        "slug": "manali",
+        "city": "Manali",
+        "country": "India"
+      },
+      "category": {
+        "name": "Adventure & Trekking",
+        "slug": "adventure-trekking"
+      }
+    },
+    {
+      "id": "cmxniki690045wlnznqkenswh",
+      "name": "Jaipur Pink City Heritage Circuit",
+      "slug": "jaipur-pink-city-heritage",
+      "destinationId": "cmxniki1h000pwlnz6n99ogri",
+      "categoryId": "cmxnikhz80002wlnz9drrt96f",
+      "shortDescription": "Four days of forts, bazaars and rooftop dinners inside the walled city.",
+      "description": "A curated heritage loop: Amber Fort before the crowds, Jantar Mantar's geometry, a block-printing workshop with local artisans, a rooftop dinner beneath Hawa Mahal's windows and a half-day to the abandoned fort of Nahargarh.",
+      "pricePerPerson": 16999,
+      "originalPrice": 19999,
+      "childPrice": 8499,
+      "durationDays": 4,
+      "durationNights": 3,
+      "difficulty": "EASY",
+      "travelStyle": "FAMILY",
+      "includes": [
+        "3 nights heritage haveli",
+        "Daily breakfast",
+        "Amber Fort entry & guide",
+        "Block-print workshop",
+        "All transfers",
+        "Rooftop farewell dinner"
+      ],
+      "excludes": [
+        "Flights/trains",
+        "Lunches & dinners (except farewell)",
+        "Elephant/jeep at Amber (optional)",
+        "Shopping"
+      ],
+      "accommodation": "Restored haveli hotel inside the Pink City (3 nights)",
+      "cancellationPolicy": "Free cancellation up to 30 days before departure (full refund). 15–29 days: 75% refund. 5–14 days: 50% refund. Within 5 days: non-refundable. One free date change permitted with 10+ days' notice.",
+      "minTravellers": 2,
+      "maxTravellers": 12,
+      "seatsTotal": 24,
+      "featured": true,
+      "published": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-12-14T16:55:39.009Z",
+      "updatedAt": "2026-12-14T16:55:39.925Z",
+      "images": [
+        {
+          "id": "cmxniki6a0046wlnzax7z2jc1",
+          "packageId": "cmxniki690045wlnznqkenswh",
+          "url": "/images/dest-jaipur.jpg",
+          "alt": "Jaipur Pink City Heritage Circuit",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki6a0047wlnzs8ky6e4w",
+          "packageId": "cmxniki690045wlnznqkenswh",
+          "url": "/images/pkg-heritage.jpg",
+          "alt": "Jaipur Pink City Heritage Circuit — view 2",
+          "sortOrder": 1
+        }
+      ],
+      "itinerary": [
+        {
+          "id": "cmxniki6a0048wlnz0h8iutl7",
+          "packageId": "cmxniki690045wlnznqkenswh",
+          "dayNumber": 1,
+          "title": "Arrive & old-city orientation",
+          "description": "Check into the haveli, guided orientation walk through Johari Bazaar, evening on the rooftop.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki6a0049wlnzl7dut0ds",
+          "packageId": "cmxniki690045wlnznqkenswh",
+          "dayNumber": 2,
+          "title": "Amber & the astronomical city",
+          "description": "Sunrise entry to Amber Fort, Jal Mahal photo stop, afternoon Jantar Mantar and City Palace.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki6a004awlnzj611mk7i",
+          "packageId": "cmxniki690045wlnznqkenswh",
+          "dayNumber": 3,
+          "title": "Craft & Hawa Mahal",
+          "description": "Morning block-printing workshop with a artisan family, Hawa Mahal façade and Sanganeri market.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki6a004bwlnzqe974efv",
+          "packageId": "cmxniki690045wlnznqkenswh",
+          "dayNumber": 4,
+          "title": "Nahargarh sunset & departure",
+          "description": "Free morning, optional Nahargarh half-day, farewell rooftop dinner before departure.",
+          "meals": "Breakfast, Dinner",
+          "stay": "Hotel"
+        }
+      ],
+      "dates": [
+        {
+          "id": "cmxniki6b004cwlnz8wasl9qo",
+          "packageId": "cmxniki690045wlnznqkenswh",
+          "date": "2026-12-23T10:00:00.000Z",
+          "seatsTotal": 24,
+          "seatsBooked": 8,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki6b004dwlnz6mxz5m1f",
+          "packageId": "cmxniki690045wlnznqkenswh",
+          "date": "2027-01-06T10:00:00.000Z",
+          "seatsTotal": 24,
+          "seatsBooked": 4,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki6b004ewlnzb3mq35m8",
+          "packageId": "cmxniki690045wlnznqkenswh",
+          "date": "2027-01-20T10:00:00.000Z",
+          "seatsTotal": 24,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki6b004fwlnzyp5v2m1v",
+          "packageId": "cmxniki690045wlnznqkenswh",
+          "date": "2027-02-03T10:00:00.000Z",
+          "seatsTotal": 24,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        }
+      ],
+      "destination": {
+        "name": "Jaipur",
+        "slug": "jaipur",
+        "city": "Jaipur",
+        "country": "India"
+      },
+      "category": {
+        "name": "Heritage & Culture",
+        "slug": "heritage-culture"
+      }
+    },
+    {
+      "id": "cmxniki4z0033wlnzres4n75e",
+      "name": "Ladakh High Pass Expedition",
+      "slug": "ladakh-high-pass-expedition",
+      "destinationId": "cmxniki11000jwlnzygepxwjv",
+      "categoryId": "cmxnikhz20000wlnzwb76b98p",
+      "shortDescription": "Seven days of passes, Pangong blues and monastery mornings above 4,000 m.",
+      "description": "A road expedition with a walking heart: Khardung La, Nubra's dunes, two nights at Pangong under more stars than you have seen, Tso Moriri's silence and a monastery circuit to close. Includes acclimatisation day in Leh — non-negotiable.",
+      "pricePerPerson": 38999,
+      "originalPrice": 44999,
+      "childPrice": 19499,
+      "durationDays": 7,
+      "durationNights": 6,
+      "difficulty": "CHALLENGING",
+      "travelStyle": "FRIENDS",
+      "includes": [
+        "6 nights hotel/camp",
+        "Daily breakfast & dinners",
+        "Innova/tempo transfers",
+        "Inner Line Permits",
+        "Oxygen cylinder & first aid",
+        "Acclimatisation day"
+      ],
+      "excludes": [
+        "Flights to Leh",
+        "Lunches",
+        "Camel safari",
+        "Travel insurance (mandatory)"
+      ],
+      "accommodation": "Hotels in Leh (3 nights), Swiss camp at Pangong (1), guesthouse in Nubra (1), hotel in Leh (1)",
+      "cancellationPolicy": "Cancellations 45+ days before departure receive a 90% refund. 20–44 days: 50% refund. Under 20 days: non-refundable. Date changes are subject to inventory and a ₹2,000 amendment fee.",
+      "minTravellers": 2,
+      "maxTravellers": 10,
+      "seatsTotal": 18,
+      "featured": true,
+      "published": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-12-14T16:55:38.963Z",
+      "updatedAt": "2026-12-14T16:55:39.915Z",
+      "images": [
+        {
+          "id": "cmxniki500034wlnzmtn2qdgr",
+          "packageId": "cmxniki4z0033wlnzres4n75e",
+          "url": "/images/dest-ladakh.jpg",
+          "alt": "Ladakh High Pass Expedition",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki500035wlnzsvrud0a5",
+          "packageId": "cmxniki4z0033wlnzres4n75e",
+          "url": "/images/pkg-trek.jpg",
+          "alt": "Ladakh High Pass Expedition — view 2",
+          "sortOrder": 1
+        }
+      ],
+      "itinerary": [
+        {
+          "id": "cmxniki500036wlnz7778khlt",
+          "packageId": "cmxniki4z0033wlnzres4n75e",
+          "dayNumber": 1,
+          "title": "Arrive Leh — absolute rest",
+          "description": "Land at 3,500 m. Transfer, no exertion, herbal tea and early night. Briefing on altitude wellness.",
+          "meals": "Dinner",
+          "stay": "Leh hotel"
+        },
+        {
+          "id": "cmxniki500037wlnzm4ruyaix",
+          "packageId": "cmxniki4z0033wlnzres4n75e",
+          "dayNumber": 2,
+          "title": "Acclimatisation & monasteries",
+          "description": "Slow morning, then Shanti Stupa, Leh Palace and a gentle walk to Thiksey's hilltop gompa.",
+          "meals": "Breakfast, Dinner",
+          "stay": "Leh hotel"
+        },
+        {
+          "id": "cmxniki500038wlnz5sk45iwv",
+          "packageId": "cmxniki4z0033wlnzres4n75e",
+          "dayNumber": 3,
+          "title": "Khardung La → Nubra",
+          "description": "Cross the 5,359 m Khardung La, descend into Nubra's dunes, double-humped camel ride optional.",
+          "meals": "Breakfast, Dinner",
+          "stay": "Nubra guesthouse"
+        },
+        {
+          "id": "cmxniki500039wlnzvinq467o",
+          "packageId": "cmxniki4z0033wlnzres4n75e",
+          "dayNumber": 4,
+          "title": "Diskit & Shyok river road",
+          "description": "Diskit Monastery's Buddha, then the Shyok river road — the most cinematic stretch of the circuit.",
+          "meals": "Breakfast, Dinner",
+          "stay": "Pangong camp"
+        },
+        {
+          "id": "cmxniki50003awlnzgg2osfez",
+          "packageId": "cmxniki4z0033wlnzres4n75e",
+          "dayNumber": 5,
+          "title": "Pangong sunrise → Leh",
+          "description": "Sunrise over the lake, back via Chang La, evening free in Leh's markets.",
+          "meals": "Breakfast, Dinner",
+          "stay": "Leh hotel"
+        },
+        {
+          "id": "cmxniki50003bwlnzbm7wl8b8",
+          "packageId": "cmxniki4z0033wlnzres4n75e",
+          "dayNumber": 6,
+          "title": "Tso Moriri day run",
+          "description": "Optional long day to Tso Moriri's wetlands — flamingos in season — or a free day in Leh.",
+          "meals": "Breakfast, Dinner",
+          "stay": "Leh hotel"
+        },
+        {
+          "id": "cmxniki50003cwlnzjxzyh3mj",
+          "packageId": "cmxniki4z0033wlnzres4n75e",
+          "dayNumber": 7,
+          "title": "Departure",
+          "description": "Morning transfer to Leh airport.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        }
+      ],
+      "dates": [
+        {
+          "id": "cmxniki52003dwlnz234n29b9",
+          "packageId": "cmxniki4z0033wlnzres4n75e",
+          "date": "2027-01-03T10:00:00.000Z",
+          "seatsTotal": 18,
+          "seatsBooked": 6,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki52003ewlnzr8e81g99",
+          "packageId": "cmxniki4z0033wlnzres4n75e",
+          "date": "2027-01-24T10:00:00.000Z",
+          "seatsTotal": 18,
+          "seatsBooked": 3,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki52003fwlnzz8a86v8w",
+          "packageId": "cmxniki4z0033wlnzres4n75e",
+          "date": "2027-02-14T10:00:00.000Z",
+          "seatsTotal": 18,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki52003gwlnzk6gm1pxj",
+          "packageId": "cmxniki4z0033wlnzres4n75e",
+          "date": "2027-03-07T10:00:00.000Z",
+          "seatsTotal": 18,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        }
+      ],
+      "destination": {
+        "name": "Ladakh",
+        "slug": "ladakh",
+        "city": "Leh",
+        "country": "India"
+      },
+      "category": {
+        "name": "Adventure & Trekking",
+        "slug": "adventure-trekking"
+      }
+    },
+    {
+      "id": "cmxniki6u004rwlnz4zalkp9x",
+      "name": "Bali Rice Terraces & Reef Escape",
+      "slug": "bali-rice-terraces-reef",
+      "destinationId": "cmxniki21000vwlnz09lkr222",
+      "categoryId": "cmxnikhzb0004wlnzvzzvar8d",
+      "shortDescription": "Six days between Ubud's jungle and the reef breaks of the south.",
+      "description": "Split-stay Bali: three nights in a private pool villa above Ubud's rice terraces, three nights beachside in Seminyak. Includes Uluwatu's Kecak sunset, a Nusa Penida snorkel day and a cooking class in a Balinese family compound.",
+      "pricePerPerson": 54999,
+      "originalPrice": 62999,
+      "childPrice": 27499,
+      "durationDays": 6,
+      "durationNights": 5,
+      "difficulty": "EASY",
+      "travelStyle": "HONEYMOON",
+      "includes": [
+        "5 nights (villa + beach hotel)",
+        "Daily breakfast",
+        "Private airport transfers",
+        "Nusa Penida snorkel day",
+        "Uluwatu Kecak tickets",
+        "Balinese cooking class"
+      ],
+      "excludes": [
+        "International flights",
+        "Visa on arrival",
+        "Lunches & dinners",
+        "Diving courses"
+      ],
+      "accommodation": "Private pool villa in Ubud (3 nights) + boutique beach hotel in Seminyak (2 nights)",
+      "cancellationPolicy": "Free cancellation up to 30 days before departure (full refund). 15–29 days: 75% refund. 5–14 days: 50% refund. Within 5 days: non-refundable. One free date change permitted with 10+ days' notice.",
+      "minTravellers": 2,
+      "maxTravellers": 6,
+      "seatsTotal": 16,
+      "featured": true,
+      "published": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-12-14T16:55:39.030Z",
+      "updatedAt": "2026-12-14T16:55:39.931Z",
+      "images": [
+        {
+          "id": "cmxniki6v004swlnz63vqp56r",
+          "packageId": "cmxniki6u004rwlnz4zalkp9x",
+          "url": "/images/dest-bali.jpg",
+          "alt": "Bali Rice Terraces & Reef Escape",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki6v004twlnzlhclm0hv",
+          "packageId": "cmxniki6u004rwlnz4zalkp9x",
+          "url": "/images/gallery-coast.jpg",
+          "alt": "Bali Rice Terraces & Reef Escape — view 2",
+          "sortOrder": 1
+        }
+      ],
+      "itinerary": [
+        {
+          "id": "cmxniki6v004uwlnzmbktfzh0",
+          "packageId": "cmxniki6u004rwlnz4zalkp9x",
+          "dayNumber": 1,
+          "title": "Arrive & Ubud villa",
+          "description": "Private transfer to Ubud, villa check-in, welcome flower bath, evening at leisure.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki6v004vwlnzjxl89l51",
+          "packageId": "cmxniki6u004rwlnz4zalkp9x",
+          "dayNumber": 2,
+          "title": "Tegallalang & temple day",
+          "description": "Sunrise at Tegallalang rice terraces, Tirta Empul purification temple, afternoon free by the pool.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki6v004wwlnzwrkwezwb",
+          "packageId": "cmxniki6u004rwlnz4zalkp9x",
+          "dayNumber": 3,
+          "title": "Cooking class & market",
+          "description": "Morning market tour with a Balinese family, then cook and eat your own nasi campur.",
+          "meals": "Breakfast, Lunch",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki6v004xwlnzeu73bv6y",
+          "packageId": "cmxniki6u004rwlnz4zalkp9x",
+          "dayNumber": 4,
+          "title": "Nusa Penida snorkel",
+          "description": "Fast boat to Nusa Penida — Manta Point and Crystal Bay snorkelling, back by sunset.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki6v004ywlnz0f1jm7e8",
+          "packageId": "cmxniki6u004rwlnz4zalkp9x",
+          "dayNumber": 5,
+          "title": "Uluwatu & Seminyak move",
+          "description": "Transfer south, afternoon beach club, sunset Kecak fire dance at Uluwatu temple.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki6v004zwlnzovmsnq1i",
+          "packageId": "cmxniki6u004rwlnz4zalkp9x",
+          "dayNumber": 6,
+          "title": "Free morning & departure",
+          "description": "Last swim and spa time, transfer to Ngurah Rai airport.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        }
+      ],
+      "dates": [
+        {
+          "id": "cmxniki750050wlnz7xcehlkw",
+          "packageId": "cmxniki6u004rwlnz4zalkp9x",
+          "date": "2026-12-27T10:00:00.000Z",
+          "seatsTotal": 16,
+          "seatsBooked": 5,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki750051wlnzgxjibcs5",
+          "packageId": "cmxniki6u004rwlnz4zalkp9x",
+          "date": "2027-01-10T10:00:00.000Z",
+          "seatsTotal": 16,
+          "seatsBooked": 3,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki750052wlnz7obrsc54",
+          "packageId": "cmxniki6u004rwlnz4zalkp9x",
+          "date": "2027-01-24T10:00:00.000Z",
+          "seatsTotal": 16,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki750053wlnze311r9b8",
+          "packageId": "cmxniki6u004rwlnz4zalkp9x",
+          "date": "2027-02-15T10:00:00.000Z",
+          "seatsTotal": 16,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        }
+      ],
+      "destination": {
+        "name": "Bali",
+        "slug": "bali",
+        "city": "Denpasar",
+        "country": "Indonesia"
+      },
+      "category": {
+        "name": "Honeymoon Escapes",
+        "slug": "honeymoon-escapes"
+      }
+    },
+    {
+      "id": "cmxniki3z001uwlnz6uolckgw",
+      "name": "Goa Beach & Sunset Escape",
+      "slug": "goa-beach-sunset-escape",
+      "destinationId": "cmxniki04000awlnzrkcp13cu",
+      "categoryId": "cmxnikhz70001wlnzjql6sy5q",
+      "shortDescription": "Four unhurried days of north Goa beaches, shack lunches and a sunset cruise.",
+      "description": "The classic Goa decompression: beach mornings in Candolim, a slow afternoon in Fontainhas, water sports at Calangute and a sunset cruise on the Mandovi with live music. Hotel stays with breakfast, airport transfers and zero compulsory sightseeing.",
+      "pricePerPerson": 15999,
+      "originalPrice": 18999,
+      "childPrice": 7999,
+      "durationDays": 4,
+      "durationNights": 3,
+      "difficulty": "EASY",
+      "travelStyle": "COUPLE",
+      "includes": [
+        "3 nights beachside hotel",
+        "Daily breakfast",
+        "Airport transfers",
+        "Sunset dinner cruise",
+        "One water-sports package",
+        "All taxes"
+      ],
+      "excludes": [
+        "Flights",
+        "Lunches & dinners (except cruise)",
+        "North Goa sightseeing cabs",
+        "Alcohol"
+      ],
+      "accommodation": "4★ resort in Candolim, 500 m from the beach",
+      "cancellationPolicy": "Free cancellation up to 15 days before departure — full refund minus processing fee. 7–14 days: 50% refund. Within 7 days: non-refundable. Date changes allowed once, free of charge, subject to availability.",
+      "minTravellers": 2,
+      "maxTravellers": 8,
+      "seatsTotal": 30,
+      "featured": true,
+      "published": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-12-14T16:55:38.927Z",
+      "updatedAt": "2026-12-14T16:55:39.902Z",
+      "images": [
+        {
+          "id": "cmxniki40001vwlnzrwgh12xe",
+          "packageId": "cmxniki3z001uwlnz6uolckgw",
+          "url": "/images/dest-goa.jpg",
+          "alt": "Goa Beach & Sunset Escape",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki40001wwlnza9rcdza7",
+          "packageId": "cmxniki3z001uwlnz6uolckgw",
+          "url": "/images/gallery-coast.jpg",
+          "alt": "Goa Beach & Sunset Escape — view 2",
+          "sortOrder": 1
+        }
+      ],
+      "itinerary": [
+        {
+          "id": "cmxniki41001xwlnz165j9ua6",
+          "packageId": "cmxniki3z001uwlnz6uolckgw",
+          "dayNumber": 1,
+          "title": "Arrive Goa — Candolim check-in",
+          "description": "Meet at Goa airport, transfer to Candolim. Evening at the beach — sunset from SinQ promenade.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki41001ywlnzeaa2cusn",
+          "packageId": "cmxniki3z001uwlnz6uolckgw",
+          "dayNumber": 2,
+          "title": "Beach day & water sports",
+          "description": "Morning at leisure, afternoon jet-ski, banana ride and parasailing at Calangute (included). Dinner at a beach shack.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki41001zwlnzj1xdigdt",
+          "packageId": "cmxniki3z001uwlnz6uolckgw",
+          "dayNumber": 3,
+          "title": "Old Goa & Fontainhas",
+          "description": "Heritage half-day: Basilica of Bom Jesus, Sé Cathedral and the Latin Quarter of Panaji. Evening free at Baga.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki410020wlnzgivjip1z",
+          "packageId": "cmxniki3z001uwlnz6uolckgw",
+          "dayNumber": 4,
+          "title": "Sunset cruise & departure",
+          "description": "Late-morning at leisure, sunset dinner cruise on the Mandovi with live DJ, then transfer for onward flight.",
+          "meals": "Breakfast, Dinner on cruise",
+          "stay": "Hotel"
+        }
+      ],
+      "dates": [
+        {
+          "id": "cmxniki410021wlnz76qvyag6",
+          "packageId": "cmxniki3z001uwlnz6uolckgw",
+          "date": "2026-12-21T10:00:00.000Z",
+          "seatsTotal": 30,
+          "seatsBooked": 10,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki410022wlnzua3kths5",
+          "packageId": "cmxniki3z001uwlnz6uolckgw",
+          "date": "2026-12-28T10:00:00.000Z",
+          "seatsTotal": 30,
+          "seatsBooked": 6,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki410023wlnzmh2lp9tq",
+          "packageId": "cmxniki3z001uwlnz6uolckgw",
+          "date": "2027-01-04T10:00:00.000Z",
+          "seatsTotal": 30,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki410024wlnzxv9ced7h",
+          "packageId": "cmxniki3z001uwlnz6uolckgw",
+          "date": "2027-01-18T10:00:00.000Z",
+          "seatsTotal": 30,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        }
+      ],
+      "destination": {
+        "name": "Goa",
+        "slug": "goa",
+        "city": "Panaji",
+        "country": "India"
+      },
+      "category": {
+        "name": "Beach & Leisure",
+        "slug": "beach-leisure"
+      }
+    },
+    {
+      "id": "cmxniki4p002qwlnznh19izrp",
+      "name": "Kashmir Tulip & Dal Lake Classic",
+      "slug": "kashmir-tulip-dal-classic",
+      "destinationId": "cmxniki0p000gwlnz95izb3xz",
+      "categoryId": "cmxnikhza0003wlnzq83mc4x6",
+      "shortDescription": "Six days across Srinagar's lakes, Mughal gardens and the meadows of Gulmarg and Pahalgam.",
+      "description": "The definitive Kashmir circuit in one unhurried loop: shikara evening on Dal Lake, the terraced Mughal gardens, a full day in Gulmarg's gondola country and a Pahalgam valley run through Lidder's pine banks. Houseboat night included.",
+      "pricePerPerson": 32999,
+      "originalPrice": 36999,
+      "childPrice": 16499,
+      "durationDays": 6,
+      "durationNights": 5,
+      "difficulty": "EASY",
+      "travelStyle": "FAMILY",
+      "includes": [
+        "5 nights (hotel + 1 houseboat)",
+        "Daily breakfast & dinner",
+        "All airport & sightseeing transfers",
+        "Shikara ride",
+        "Gulmarg gondola (phase 1)",
+        "Local guide"
+      ],
+      "excludes": [
+        "Flights",
+        "Gulmarg phase 2 gondola",
+        "Pony rides",
+        "Lunches"
+      ],
+      "accommodation": "Houseboat on Dal Lake (1 night) + 4★ hotels in Srinagar (4 nights)",
+      "cancellationPolicy": "Free cancellation up to 30 days before departure (full refund). 15–29 days: 75% refund. 5–14 days: 50% refund. Within 5 days: non-refundable. One free date change permitted with 10+ days' notice.",
+      "minTravellers": 2,
+      "maxTravellers": 10,
+      "seatsTotal": 24,
+      "featured": true,
+      "published": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-12-14T16:55:38.953Z",
+      "updatedAt": "2026-12-14T16:55:39.912Z",
+      "images": [
+        {
+          "id": "cmxniki4q002rwlnzulvlnyaj",
+          "packageId": "cmxniki4p002qwlnznh19izrp",
+          "url": "/images/dest-kashmir.jpg",
+          "alt": "Kashmir Tulip & Dal Lake Classic",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki4q002swlnzcnwz0k0h",
+          "packageId": "cmxniki4p002qwlnznh19izrp",
+          "url": "/images/pkg-snow.jpg",
+          "alt": "Kashmir Tulip & Dal Lake Classic — view 2",
+          "sortOrder": 1
+        }
+      ],
+      "itinerary": [
+        {
+          "id": "cmxniki4r002twlnzdb4ps3dc",
+          "packageId": "cmxniki4p002qwlnznh19izrp",
+          "dayNumber": 1,
+          "title": "Arrive Srinagar — shikara evening",
+          "description": "Airport transfer to the houseboat. Sunset shikara ride through the lake's canals and floating gardens.",
+          "meals": "Dinner",
+          "stay": "Dal Lake houseboat"
+        },
+        {
+          "id": "cmxniki4r002uwlnz5vyr1h3n",
+          "packageId": "cmxniki4p002qwlnznh19izrp",
+          "dayNumber": 2,
+          "title": "Mughal gardens & old city",
+          "description": "Shalimar, Nishat and Chashm-e-Shahi, then the old city's spice and kahwa markets.",
+          "meals": "Breakfast, Dinner",
+          "stay": "Srinagar hotel"
+        },
+        {
+          "id": "cmxniki4r002vwlnzdeqkowm8",
+          "packageId": "cmxniki4p002qwlnznh19izrp",
+          "dayNumber": 3,
+          "title": "Gulmarg day trip",
+          "description": "2.5-hour drive to Gulmarg, gondola to Apharwand meadow, snow play or short walk depending on season.",
+          "meals": "Breakfast, Dinner",
+          "stay": "Srinagar hotel"
+        },
+        {
+          "id": "cmxniki4r002wwlnzv5xpv2u5",
+          "packageId": "cmxniki4p002qwlnznh19izrp",
+          "dayNumber": 4,
+          "title": "Pahalgam & Betaab Valley",
+          "description": "Drive via Saffanagri to Pahalgam, Betaab Valley and Aru Valley by local cab.",
+          "meals": "Breakfast, Dinner",
+          "stay": "Srinagar hotel"
+        },
+        {
+          "id": "cmxniki4r002xwlnzx8pj0jq0",
+          "packageId": "cmxniki4p002qwlnznh19izrp",
+          "dayNumber": 5,
+          "title": "Free day — Dachigam option",
+          "description": "Morning at leisure or an optional half-day to Dachigam's trout streams; farewell wazwan dinner.",
+          "meals": "Breakfast, Dinner",
+          "stay": "Srinagar hotel"
+        },
+        {
+          "id": "cmxniki4r002ywlnzsqesiacx",
+          "packageId": "cmxniki4p002qwlnznh19izrp",
+          "dayNumber": 6,
+          "title": "Departure",
+          "description": "Transfer to Srinagar airport for your flight home.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        }
+      ],
+      "dates": [
+        {
+          "id": "cmxniki4s002zwlnzbic3gy62",
+          "packageId": "cmxniki4p002qwlnznh19izrp",
+          "date": "2026-12-30T10:00:00.000Z",
+          "seatsTotal": 24,
+          "seatsBooked": 8,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki4s0030wlnz8pyezk7v",
+          "packageId": "cmxniki4p002qwlnznh19izrp",
+          "date": "2027-01-13T10:00:00.000Z",
+          "seatsTotal": 24,
+          "seatsBooked": 4,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki4s0031wlnz7kxrtag1",
+          "packageId": "cmxniki4p002qwlnznh19izrp",
+          "date": "2027-01-27T10:00:00.000Z",
+          "seatsTotal": 24,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki4s0032wlnz6mahoa46",
+          "packageId": "cmxniki4p002qwlnznh19izrp",
+          "date": "2027-02-17T10:00:00.000Z",
+          "seatsTotal": 24,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        }
+      ],
+      "destination": {
+        "name": "Kashmir",
+        "slug": "kashmir",
+        "city": "Srinagar",
+        "country": "India"
+      },
+      "category": {
+        "name": "Family Holidays",
+        "slug": "family-holidays"
+      }
+    },
+    {
+      "id": "cmxniki5z003uwlnzta8cugbz",
+      "name": "Alleppey Houseboat Honeymoon",
+      "slug": "alleppey-houseboat-honeymoon",
+      "destinationId": "cmxniki19000mwlnzl9fkvuyq",
+      "categoryId": "cmxnikhzb0004wlnzvzzvar8d",
+      "shortDescription": "Four days of private canals, candlelit decks and slow tropical mornings.",
+      "description": "A honeymoon built around stillness: two nights in a beach resort near Marari, one full night on a private houseboat with decorated deck and candlelight dinner, and an Ayurvedic couples' ritual on the final morning.",
+      "pricePerPerson": 24999,
+      "originalPrice": 28999,
+      "childPrice": null,
+      "durationDays": 4,
+      "durationNights": 3,
+      "difficulty": "EASY",
+      "travelStyle": "HONEYMOON",
+      "includes": [
+        "3 nights (resort + private houseboat)",
+        "Daily breakfast",
+        "Candlelight dinner on board",
+        "Couples' Ayurvedic massage (60 min)",
+        "All transfers",
+        "Honeymoon cake"
+      ],
+      "excludes": [
+        "Flights",
+        "Lunches ashore",
+        "Optional backwater canoe",
+        "Alcohol"
+      ],
+      "accommodation": "Beach resort at Marari (2 nights) + private deluxe houseboat (1 night)",
+      "cancellationPolicy": "Free cancellation up to 15 days before departure — full refund minus processing fee. 7–14 days: 50% refund. Within 7 days: non-refundable. Date changes allowed once, free of charge, subject to availability.",
+      "minTravellers": 2,
+      "maxTravellers": 4,
+      "seatsTotal": 12,
+      "featured": false,
+      "published": true,
+      "rating": 5,
+      "reviewCount": 1,
+      "createdAt": "2026-12-14T16:55:38.999Z",
+      "updatedAt": "2026-12-14T16:55:39.921Z",
+      "images": [
+        {
+          "id": "cmxniki5z003vwlnzwpvf1oqg",
+          "packageId": "cmxniki5z003uwlnzta8cugbz",
+          "url": "/images/dest-kerala.jpg",
+          "alt": "Alleppey Houseboat Honeymoon",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki5z003wwlnz58o8tajo",
+          "packageId": "cmxniki5z003uwlnzta8cugbz",
+          "url": "/images/gallery-coast.jpg",
+          "alt": "Alleppey Houseboat Honeymoon — view 2",
+          "sortOrder": 1
+        }
+      ],
+      "itinerary": [
+        {
+          "id": "cmxniki60003xwlnzlg3d87lu",
+          "packageId": "cmxniki5z003uwlnzta8cugbz",
+          "dayNumber": 1,
+          "title": "Arrive Marari",
+          "description": "Private transfer to the beach resort, evening on Marari's empty sand.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki60003ywlnz6jdgb1ko",
+          "packageId": "cmxniki5z003uwlnzta8cugbz",
+          "dayNumber": 2,
+          "title": "Backwater village day",
+          "description": "Slow canoe through the Kuttanad canals, toddy-tapper lunch, sunset back at the resort.",
+          "meals": "Breakfast, Lunch",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki60003zwlnzpydxph7s",
+          "packageId": "cmxniki5z003uwlnzta8cugbz",
+          "dayNumber": 3,
+          "title": "Private houseboat",
+          "description": "Board your decorated kettuvallam at noon; candlelight dinner under the canopy as the boat anchors for the night.",
+          "meals": "Breakfast, Lunch, Dinner",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki600040wlnz63y0i56o",
+          "packageId": "cmxniki5z003uwlnzta8cugbz",
+          "dayNumber": 4,
+          "title": "Ayurveda & departure",
+          "description": "Morning couples' massage, breakfast, transfer to Kochi airport.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        }
+      ],
+      "dates": [
+        {
+          "id": "cmxniki600041wlnzuhlhxtbk",
+          "packageId": "cmxniki5z003uwlnzta8cugbz",
+          "date": "2026-12-29T10:00:00.000Z",
+          "seatsTotal": 12,
+          "seatsBooked": 4,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki600042wlnzq323ml2x",
+          "packageId": "cmxniki5z003uwlnzta8cugbz",
+          "date": "2027-01-12T10:00:00.000Z",
+          "seatsTotal": 12,
+          "seatsBooked": 2,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki600043wlnz96ff4oxx",
+          "packageId": "cmxniki5z003uwlnzta8cugbz",
+          "date": "2027-01-26T10:00:00.000Z",
+          "seatsTotal": 12,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki610044wlnzr677xmt1",
+          "packageId": "cmxniki5z003uwlnzta8cugbz",
+          "date": "2027-02-09T10:00:00.000Z",
+          "seatsTotal": 12,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        }
+      ],
+      "destination": {
+        "name": "Kerala",
+        "slug": "kerala",
+        "city": "Kochi",
+        "country": "India"
+      },
+      "category": {
+        "name": "Honeymoon Escapes",
+        "slug": "honeymoon-escapes"
+      }
+    },
+    {
+      "id": "cmxniki6f004gwlnzhu91lmgp",
+      "name": "Rishikesh Ganga Rafting & Yoga",
+      "slug": "rishikesh-rafting-yoga",
+      "destinationId": "cmxniki1t000swlnzmdssr3tp",
+      "categoryId": "cmxnikhz20000wlnzwb76b98p",
+      "shortDescription": "Four days of Grade II rapids, cliff jumps and sunrise yoga on the Ganga.",
+      "description": "The Rishikesh double bill: two days of white water (16 km Shivpuri run, cliff jump and beach camp night), then two days of ashram mornings, the Beatles ashram and the evening aarti at Parmarth.",
+      "pricePerPerson": 14999,
+      "originalPrice": 17499,
+      "childPrice": null,
+      "durationDays": 4,
+      "durationNights": 3,
+      "difficulty": "MODERATE",
+      "travelStyle": "SOLO",
+      "includes": [
+        "3 nights (camp + hostel/hotel)",
+        "Daily breakfast & camp dinner",
+        "16 km rafting session",
+        "All gear & safety briefing",
+        "Yoga sessions",
+        "Ganga aarti seats"
+      ],
+      "excludes": [
+        "Delhi transfers",
+        "Lunches",
+        "Bungee jump (optional)",
+        "Personal expenses"
+      ],
+      "accommodation": "Beach camp at Shivpuri (1 night) + riverside hostel in Tapovan (2 nights)",
+      "cancellationPolicy": "Free cancellation up to 15 days before departure — full refund minus processing fee. 7–14 days: 50% refund. Within 7 days: non-refundable. Date changes allowed once, free of charge, subject to availability.",
+      "minTravellers": 2,
+      "maxTravellers": 14,
+      "seatsTotal": 22,
+      "featured": false,
+      "published": true,
+      "rating": 4,
+      "reviewCount": 1,
+      "createdAt": "2026-12-14T16:55:39.015Z",
+      "updatedAt": "2026-12-14T16:55:39.928Z",
+      "images": [
+        {
+          "id": "cmxniki6g004hwlnzfhrt97i2",
+          "packageId": "cmxniki6f004gwlnzhu91lmgp",
+          "url": "/images/dest-rishikesh.jpg",
+          "alt": "Rishikesh Ganga Rafting & Yoga",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki6g004iwlnzkm8roepl",
+          "packageId": "cmxniki6f004gwlnzhu91lmgp",
+          "url": "/images/pkg-trek.jpg",
+          "alt": "Rishikesh Ganga Rafting & Yoga — view 2",
+          "sortOrder": 1
+        }
+      ],
+      "itinerary": [
+        {
+          "id": "cmxniki6h004jwlnzkzl53153",
+          "packageId": "cmxniki6f004gwlnzhu91lmgp",
+          "dayNumber": 1,
+          "title": "Arrive & riverside evening",
+          "description": "Transfer to Tapovan, orientation, sunset Ganga aarti at Parmarth Niketan.",
+          "meals": "Dinner",
+          "stay": "Riverside hostel"
+        },
+        {
+          "id": "cmxniki6h004kwlnzsb97epx2",
+          "packageId": "cmxniki6f004gwlnzhu91lmgp",
+          "dayNumber": 2,
+          "title": "Rafting day & beach camp",
+          "description": "Drive to Shivpuri, 16 km Grade II–III rafting with cliff jump, night at a beach camp with bonfire.",
+          "meals": "Breakfast, Dinner",
+          "stay": "Shivpuri beach camp"
+        },
+        {
+          "id": "cmxniki6h004lwlnzpnjyzwwo",
+          "packageId": "cmxniki6f004gwlnzhu91lmgp",
+          "dayNumber": 3,
+          "title": "Yoga morning & Beatles ashram",
+          "description": "Sunrise yoga class, late breakfast, afternoon at the Beatles ashram's meditation cells.",
+          "meals": "Breakfast",
+          "stay": "Riverside hostel"
+        },
+        {
+          "id": "cmxniki6h004mwlnzc8xqol50",
+          "packageId": "cmxniki6f004gwlnzhu91lmgp",
+          "dayNumber": 4,
+          "title": "Neer Garh & departure",
+          "description": "Early hike to Neer Garh waterfall, café breakfast, departure by noon.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        }
+      ],
+      "dates": [
+        {
+          "id": "cmxniki6h004nwlnz27qyasgz",
+          "packageId": "cmxniki6f004gwlnzhu91lmgp",
+          "date": "2026-12-22T10:00:00.000Z",
+          "seatsTotal": 22,
+          "seatsBooked": 7,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki6h004owlnz9koqvpol",
+          "packageId": "cmxniki6f004gwlnzhu91lmgp",
+          "date": "2026-12-29T10:00:00.000Z",
+          "seatsTotal": 22,
+          "seatsBooked": 4,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki6h004pwlnzgdjlqulb",
+          "packageId": "cmxniki6f004gwlnzhu91lmgp",
+          "date": "2027-01-12T10:00:00.000Z",
+          "seatsTotal": 22,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki6h004qwlnzirl0l6ue",
+          "packageId": "cmxniki6f004gwlnzhu91lmgp",
+          "date": "2027-01-26T10:00:00.000Z",
+          "seatsTotal": 22,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        }
+      ],
+      "destination": {
+        "name": "Rishikesh",
+        "slug": "rishikesh",
+        "city": "Rishikesh",
+        "country": "India"
+      },
+      "category": {
+        "name": "Adventure & Trekking",
+        "slug": "adventure-trekking"
+      }
+    },
+    {
+      "id": "cmxniki7v005xwlnziunkw77v",
+      "name": "Thailand Islands & Street Food Trail",
+      "slug": "thailand-islands-food-trail",
+      "destinationId": "cmxniki350014wlnz7rq4zgxt",
+      "categoryId": "cmxnikhz70001wlnzjql6sy5q",
+      "shortDescription": "Five days of limestone bays, night markets and a Bangkok temple finale.",
+      "description": "Bangkok's temples and train markets first, then a short hop to the Andaman side — Phang Nga Bay by long-tail, Phi Phi's coves and three unhurried beach days. Street-food crawl and cooking class included.",
+      "pricePerPerson": 42999,
+      "originalPrice": 48999,
+      "childPrice": 21499,
+      "durationDays": 5,
+      "durationNights": 4,
+      "difficulty": "EASY",
+      "travelStyle": "FRIENDS",
+      "includes": [
+        "4 nights hotel",
+        "Daily breakfast",
+        "Bangkok–Phuket flight",
+        "Phi Phi day cruise",
+        "Street-food crawl",
+        "Cooking class"
+      ],
+      "excludes": [
+        "International flights",
+        "Visa (if applicable)",
+        "Lunches & dinners (except listed)",
+        "Diving & water sports"
+      ],
+      "accommodation": "Boutique hotel in Bangkok (1 night) + beachfront hotel in Phuket (3 nights)",
+      "cancellationPolicy": "Free cancellation up to 30 days before departure (full refund). 15–29 days: 75% refund. 5–14 days: 50% refund. Within 5 days: non-refundable. One free date change permitted with 10+ days' notice.",
+      "minTravellers": 2,
+      "maxTravellers": 12,
+      "seatsTotal": 26,
+      "featured": false,
+      "published": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-12-14T16:55:39.067Z",
+      "updatedAt": "2026-12-14T16:55:39.941Z",
+      "images": [
+        {
+          "id": "cmxniki81005ywlnz7wajwlby",
+          "packageId": "cmxniki7v005xwlnziunkw77v",
+          "url": "/images/dest-thailand.jpg",
+          "alt": "Thailand Islands & Street Food Trail",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki81005zwlnzsyv1obou",
+          "packageId": "cmxniki7v005xwlnziunkw77v",
+          "url": "/images/gallery-coast.jpg",
+          "alt": "Thailand Islands & Street Food Trail — view 2",
+          "sortOrder": 1
+        }
+      ],
+      "itinerary": [
+        {
+          "id": "cmxniki850060wlnz0th66520",
+          "packageId": "cmxniki7v005xwlnziunkw77v",
+          "dayNumber": 1,
+          "title": "Arrive Bangkok",
+          "description": "Check in, evening street-food crawl through Yaowarat (Chinatown).",
+          "meals": "Dinner",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki850061wlnzj5ab3s0q",
+          "packageId": "cmxniki7v005xwlnziunkw77v",
+          "dayNumber": 2,
+          "title": "Temples & flight south",
+          "description": "Grand Palace and Wat Pho at opening, afternoon flight to Phuket.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki850062wlnz85rcmx3y",
+          "packageId": "cmxniki7v005xwlnziunkw77v",
+          "dayNumber": 3,
+          "title": "Phang Nga Bay",
+          "description": "Long-tail through the karsts to Hong Island's lagoon, seafood lunch on floating village.",
+          "meals": "Breakfast, Lunch",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki850063wlnz17ue4qiz",
+          "packageId": "cmxniki7v005xwlnziunkw77v",
+          "dayNumber": 4,
+          "title": "Phi Phi cruise",
+          "description": "Speedboat to Maya Bay, Pileh lagoon snorkelling, Monkey Beach, sunset return.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki850064wlnzzyop0vpm",
+          "packageId": "cmxniki7v005xwlnziunkw77v",
+          "dayNumber": 5,
+          "title": "Cooking class & departure",
+          "description": "Morning market-to-wok Thai cooking class, afternoon free, evening flight home.",
+          "meals": "Breakfast, Lunch",
+          "stay": "Hotel"
+        }
+      ],
+      "dates": [
+        {
+          "id": "cmxniki850065wlnz5zpet8og",
+          "packageId": "cmxniki7v005xwlnziunkw77v",
+          "date": "2026-12-31T10:00:00.000Z",
+          "seatsTotal": 26,
+          "seatsBooked": 9,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki850066wlnz3evvgd1w",
+          "packageId": "cmxniki7v005xwlnziunkw77v",
+          "date": "2027-01-14T10:00:00.000Z",
+          "seatsTotal": 26,
+          "seatsBooked": 5,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki850067wlnzy0wmc8mh",
+          "packageId": "cmxniki7v005xwlnziunkw77v",
+          "date": "2027-01-28T10:00:00.000Z",
+          "seatsTotal": 26,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki850068wlnzv9tc4jfm",
+          "packageId": "cmxniki7v005xwlnziunkw77v",
+          "date": "2027-02-11T10:00:00.000Z",
+          "seatsTotal": 26,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        }
+      ],
+      "destination": {
+        "name": "Thailand",
+        "slug": "thailand",
+        "city": "Phuket",
+        "country": "Thailand"
+      },
+      "category": {
+        "name": "Beach & Leisure",
+        "slug": "beach-leisure"
+      }
+    },
+    {
+      "id": "cmxniki470025wlnz72dfb7v8",
+      "name": "Goa Old Quarter & Dudhsagar Dash",
+      "slug": "goa-heritage-dudhsagar",
+      "destinationId": "cmxniki04000awlnzrkcp13cu",
+      "categoryId": "cmxnikhz80002wlnz9drrt96f",
+      "shortDescription": "Five days pairing Portuguese Goa with a jeep safari to India's tallest cascades.",
+      "description": "For travellers who want more than the beach: two days of UNESCO old Goa and Ancestral Goa villages, then an off-road jeep to Dudhsagar's four-tier waterfall, plus a slow beach finish in South Goa.",
+      "pricePerPerson": 19499,
+      "originalPrice": null,
+      "childPrice": 9749,
+      "durationDays": 5,
+      "durationNights": 4,
+      "difficulty": "EASY",
+      "travelStyle": "FAMILY",
+      "includes": [
+        "4 nights hotel (North + South)",
+        "Daily breakfast",
+        "Dudhsagar jeep safari",
+        "Heritage walking tour",
+        "Airport transfers"
+      ],
+      "excludes": [
+        "Flights",
+        "Lunches & dinners",
+        "Church entry donations",
+        "Personal shopping"
+      ],
+      "accommodation": "3★ hotel in Panaji (2 nights) + 4★ beach resort in Palolem (2 nights)",
+      "cancellationPolicy": "Free cancellation up to 30 days before departure (full refund). 15–29 days: 75% refund. 5–14 days: 50% refund. Within 5 days: non-refundable. One free date change permitted with 10+ days' notice.",
+      "minTravellers": 2,
+      "maxTravellers": 10,
+      "seatsTotal": 24,
+      "featured": false,
+      "published": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-12-14T16:55:38.935Z",
+      "updatedAt": "2026-12-14T16:55:39.905Z",
+      "images": [
+        {
+          "id": "cmxniki480026wlnz08euvtmf",
+          "packageId": "cmxniki470025wlnz72dfb7v8",
+          "url": "/images/pkg-heritage.jpg",
+          "alt": "Goa Old Quarter & Dudhsagar Dash",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki480027wlnzw0t79mbn",
+          "packageId": "cmxniki470025wlnz72dfb7v8",
+          "url": "/images/dest-goa.jpg",
+          "alt": "Goa Old Quarter & Dudhsagar Dash — view 2",
+          "sortOrder": 1
+        }
+      ],
+      "itinerary": [
+        {
+          "id": "cmxniki480028wlnzikvfh92f",
+          "packageId": "cmxniki470025wlnz72dfb7v8",
+          "dayNumber": 1,
+          "title": "Arrive & Panaji old quarter",
+          "description": "Transfer to Panaji, guided evening walk through Fontainhas with a feni tasting.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki480029wlnz36s606j4",
+          "packageId": "cmxniki470025wlnz72dfb7v8",
+          "dayNumber": 2,
+          "title": "UNESCO old Goa",
+          "description": "Basilica of Bom Jesus, Sé Cathedral, St. Francis of Assisi and the archaeological museum.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki48002awlnzlcyibx3p",
+          "packageId": "cmxniki470025wlnz72dfb7v8",
+          "dayNumber": 3,
+          "title": "Dudhsagar jeep safari",
+          "description": "Full-day 4×4 safari through the Bhagwan Mahavir sanctuary to the base of the 310 m waterfall. Packed lunch included.",
+          "meals": "Breakfast, Lunch",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki48002bwlnzssp2vkxt",
+          "packageId": "cmxniki470025wlnz72dfb7v8",
+          "dayNumber": 4,
+          "title": "Transfer to Palolem",
+          "description": "Drive south to Palolem via Margao's market. Afternoon on the bay, dolphin-spotting boat optional.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki48002cwlnztxo37brq",
+          "packageId": "cmxniki470025wlnz72dfb7v8",
+          "dayNumber": 5,
+          "title": "South Goa & departure",
+          "description": "Colva beach and the Basilica of Bom Jesus of Miracles, then airport transfer.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        }
+      ],
+      "dates": [
+        {
+          "id": "cmxniki49002dwlnzmvabw7ri",
+          "packageId": "cmxniki470025wlnz72dfb7v8",
+          "date": "2026-12-26T10:00:00.000Z",
+          "seatsTotal": 24,
+          "seatsBooked": 8,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki49002ewlnz575wujpu",
+          "packageId": "cmxniki470025wlnz72dfb7v8",
+          "date": "2027-01-09T10:00:00.000Z",
+          "seatsTotal": 24,
+          "seatsBooked": 4,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki49002fwlnz2kjinsqf",
+          "packageId": "cmxniki470025wlnz72dfb7v8",
+          "date": "2027-01-23T10:00:00.000Z",
+          "seatsTotal": 24,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki49002gwlnzbk1bipbj",
+          "packageId": "cmxniki470025wlnz72dfb7v8",
+          "date": "2027-02-13T10:00:00.000Z",
+          "seatsTotal": 24,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        }
+      ],
+      "destination": {
+        "name": "Goa",
+        "slug": "goa",
+        "city": "Panaji",
+        "country": "India"
+      },
+      "category": {
+        "name": "Heritage & Culture",
+        "slug": "heritage-culture"
+      }
+    },
+    {
+      "id": "cmxniki4f002hwlnzldohu8e1",
+      "name": "Lonavala Monsoon Ghats Retreat",
+      "slug": "lonavala-monsoon-retreat",
+      "destinationId": "cmxniki0a000dwlnzdwlnpeao",
+      "categoryId": "cmxnikhze0006wlnzlr7ptwr9",
+      "shortDescription": "A restorative long weekend of misty viewpoints, cave trails and lakeside campfires.",
+      "description": "Two days engineered for Mumbai and Pune: Bhaja caves in the morning mist, Tiger's Leap at golden hour, Pawna lakeside camping with a bonfire, and a spa session before you head back down the ghat.",
+      "pricePerPerson": 7999,
+      "originalPrice": 9499,
+      "childPrice": 3999,
+      "durationDays": 2,
+      "durationNights": 1,
+      "difficulty": "EASY",
+      "travelStyle": "COUPLE",
+      "includes": [
+        "1 night lakeside tent/cottage",
+        "Bonfire & BBQ dinner",
+        "Bhaja caves guided walk",
+        "Sunrise viewpoint transfer",
+        "Breakfast"
+      ],
+      "excludes": [
+        "Transport from Mumbai/Pune",
+        "Lunches",
+        "Water sports at Pawna",
+        "Personal expenses"
+      ],
+      "accommodation": "Luxury safari tent at Pawna Lake (1 night)",
+      "cancellationPolicy": "Free cancellation up to 15 days before departure — full refund minus processing fee. 7–14 days: 50% refund. Within 7 days: non-refundable. Date changes allowed once, free of charge, subject to availability.",
+      "minTravellers": 2,
+      "maxTravellers": 16,
+      "seatsTotal": 20,
+      "featured": false,
+      "published": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-12-14T16:55:38.943Z",
+      "updatedAt": "2026-12-14T16:55:39.909Z",
+      "images": [
+        {
+          "id": "cmxniki4g002iwlnztzkwj3f8",
+          "packageId": "cmxniki4f002hwlnzldohu8e1",
+          "url": "/images/dest-lonavala.jpg",
+          "alt": "Lonavala Monsoon Ghats Retreat",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki4g002jwlnzi0tl19gw",
+          "packageId": "cmxniki4f002hwlnzldohu8e1",
+          "url": "/images/gallery-mountain.jpg",
+          "alt": "Lonavala Monsoon Ghats Retreat — view 2",
+          "sortOrder": 1
+        }
+      ],
+      "itinerary": [
+        {
+          "id": "cmxniki4h002kwlnzoh78w81h",
+          "packageId": "cmxniki4f002hwlnzldohu8e1",
+          "dayNumber": 1,
+          "title": "Ghat drive, caves & camp",
+          "description": "Arrive Lonavala by noon, guided walk through Bhaja caves, sunset at Tiger's Leap, then BBQ and bonfire at Pawna camp.",
+          "meals": "Dinner",
+          "stay": "Hotel"
+        },
+        {
+          "id": "cmxniki4h002lwlnz2isox47h",
+          "packageId": "cmxniki4f002hwlnzldohu8e1",
+          "dayNumber": 2,
+          "title": "Sunrise, lake & return",
+          "description": "Sunrise over the still lake, breakfast, optional kayaking, departure by early afternoon.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        }
+      ],
+      "dates": [
+        {
+          "id": "cmxniki4h002mwlnzcubdmppl",
+          "packageId": "cmxniki4f002hwlnzldohu8e1",
+          "date": "2026-12-20T10:00:00.000Z",
+          "seatsTotal": 20,
+          "seatsBooked": 7,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki4h002nwlnzkh5xd2vj",
+          "packageId": "cmxniki4f002hwlnzldohu8e1",
+          "date": "2026-12-27T10:00:00.000Z",
+          "seatsTotal": 20,
+          "seatsBooked": 4,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki4h002owlnz55xmx00v",
+          "packageId": "cmxniki4f002hwlnzldohu8e1",
+          "date": "2027-01-03T10:00:00.000Z",
+          "seatsTotal": 20,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki4h002pwlnzwg5sqzgw",
+          "packageId": "cmxniki4f002hwlnzldohu8e1",
+          "date": "2027-01-10T10:00:00.000Z",
+          "seatsTotal": 20,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        }
+      ],
+      "destination": {
+        "name": "Lonavala",
+        "slug": "lonavala",
+        "city": "Lonavala",
+        "country": "India"
+      },
+      "category": {
+        "name": "Wellness & Retreats",
+        "slug": "wellness-retreats"
+      }
+    },
+    {
+      "id": "cmxniki3s001iwlnz67at9mn5",
+      "name": "Kasol & Tosh Village Trail",
+      "slug": "kasol-tosh-trail",
+      "destinationId": "cmxnikhzw0007wlnz2wuy1euw",
+      "categoryId": "cmxnikhz20000wlnzwb76b98p",
+      "shortDescription": "Five days through Parvati's cafés, village trails and hot springs at Tosh.",
+      "description": "The Parvati valley at walking pace: Israeli cafés in Kasol, a guided village trail to Tosh, Kheerganga's hot springs and a night under stars. Designed for solo travellers and small groups who'd rather walk than bus.",
+      "pricePerPerson": 21499,
+      "originalPrice": null,
+      "childPrice": 10749,
+      "durationDays": 5,
+      "durationNights": 4,
+      "difficulty": "MODERATE",
+      "travelStyle": "SOLO",
+      "includes": [
+        "4 nights (hotel + camps)",
+        "Daily breakfast & 3 dinners",
+        "Delhi–Kasol Volvo transfers",
+        "Local taxis to trailheads",
+        "Trek leader & cook",
+        "Camping gear & sleeping bags"
+      ],
+      "excludes": [
+        "Flights",
+        "Lunches",
+        "Personal gear",
+        "Hot-spring entry (₹50)"
+      ],
+      "accommodation": "Guesthouse in Kasol (2 nights), alpine camps at Tosh and Kheerganga (2 nights)",
+      "cancellationPolicy": "Free cancellation up to 30 days before departure (full refund). 15–29 days: 75% refund. 5–14 days: 50% refund. Within 5 days: non-refundable. One free date change permitted with 10+ days' notice.",
+      "minTravellers": 2,
+      "maxTravellers": 10,
+      "seatsTotal": 16,
+      "featured": false,
+      "published": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-12-14T16:55:38.920Z",
+      "updatedAt": "2026-12-14T16:55:39.896Z",
+      "images": [
+        {
+          "id": "cmxniki3s001jwlnz0zgq8ysn",
+          "packageId": "cmxniki3s001iwlnz67at9mn5",
+          "url": "/images/pkg-trek.jpg",
+          "alt": "Kasol & Tosh Village Trail",
+          "sortOrder": 0
+        },
+        {
+          "id": "cmxniki3s001kwlnz1x4vediu",
+          "packageId": "cmxniki3s001iwlnz67at9mn5",
+          "url": "/images/dest-manali.jpg",
+          "alt": "Kasol & Tosh Village Trail — view 2",
+          "sortOrder": 1
+        }
+      ],
+      "itinerary": [
+        {
+          "id": "cmxniki3t001lwlnz0bubowki",
+          "packageId": "cmxniki3s001iwlnz67at9mn5",
+          "dayNumber": 1,
+          "title": "Delhi → Kasol overnight",
+          "description": "Evening Volvo departure from Delhi's Majnu Ka Tilla. Dinner en route.",
+          "meals": "Dinner",
+          "stay": "Volvo coach"
+        },
+        {
+          "id": "cmxniki3t001mwlnzu2jfohdw",
+          "packageId": "cmxniki3s001iwlnz67at9mn5",
+          "dayNumber": 2,
+          "title": "Kasol — Malana day walk",
+          "description": "Arrive Kasol, settle in, afternoon gentle walk toward Malana road with a riverside picnic.",
+          "meals": "Breakfast, Dinner",
+          "stay": "Kasol guesthouse"
+        },
+        {
+          "id": "cmxniki3t001nwlnzecwlbeip",
+          "packageId": "cmxniki3s001iwlnz67at9mn5",
+          "dayNumber": 3,
+          "title": "Tosh village trail",
+          "description": "Drive to Barshaini, then a 2.5 km village trail into Tosh. Sunset over the valley from the village edge.",
+          "meals": "Breakfast, Dinner",
+          "stay": "Tosh camp"
+        },
+        {
+          "id": "cmxniki3t001owlnz8aira1ag",
+          "packageId": "cmxniki3s001iwlnz67at9mn5",
+          "dayNumber": 4,
+          "title": "Kheerganga hot springs",
+          "description": "Full-day 8 km trek to Kheerganga, soak in the natural hot springs, camp under the stars.",
+          "meals": "Breakfast, Dinner",
+          "stay": "Kheerganga camp"
+        },
+        {
+          "id": "cmxniki3t001pwlnzpnixnjt3",
+          "packageId": "cmxniki3s001iwlnz67at9mn5",
+          "dayNumber": 5,
+          "title": "Return & Delhi connection",
+          "description": "Descend to Barshaini, drive to Kasol for lunch, evening Volvo back to Delhi.",
+          "meals": "Breakfast",
+          "stay": "Hotel"
+        }
+      ],
+      "dates": [
+        {
+          "id": "cmxniki3u001qwlnzhru6qiwz",
+          "packageId": "cmxniki3s001iwlnz67at9mn5",
+          "date": "2026-12-24T10:00:00.000Z",
+          "seatsTotal": 16,
+          "seatsBooked": 5,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki3u001rwlnz2b86jdf4",
+          "packageId": "cmxniki3s001iwlnz67at9mn5",
+          "date": "2027-01-07T10:00:00.000Z",
+          "seatsTotal": 16,
+          "seatsBooked": 3,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki3u001swlnzfzc45ayc",
+          "packageId": "cmxniki3s001iwlnz67at9mn5",
+          "date": "2027-01-21T10:00:00.000Z",
+          "seatsTotal": 16,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        },
+        {
+          "id": "cmxniki3u001twlnzxrw6dqv1",
+          "packageId": "cmxniki3s001iwlnz67at9mn5",
+          "date": "2027-02-04T10:00:00.000Z",
+          "seatsTotal": 16,
+          "seatsBooked": 0,
+          "priceOverride": null,
+          "active": true
+        }
+      ],
+      "destination": {
+        "name": "Manali",
+        "slug": "manali",
+        "city": "Manali",
+        "country": "India"
+      },
+      "category": {
+        "name": "Adventure & Trekking",
+        "slug": "adventure-trekking"
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": "cmxnikhz20000wlnzwb76b98p",
+      "name": "Adventure & Trekking",
+      "slug": "adventure-trekking",
+      "type": "EXPERIENCE",
+      "description": "High passes, rapids and ridgelines.",
+      "icon": "mountain",
+      "sortOrder": 1
+    },
+    {
+      "id": "cmxnikhz70001wlnzjql6sy5q",
+      "name": "Beach & Leisure",
+      "slug": "beach-leisure",
+      "type": "PACKAGE",
+      "description": "Slow days by the water.",
+      "icon": "umbrella",
+      "sortOrder": 2
+    },
+    {
+      "id": "cmxnikhz80002wlnz9drrt96f",
+      "name": "Heritage & Culture",
+      "slug": "heritage-culture",
+      "type": "PACKAGE",
+      "description": "Forts, temples and old quarters.",
+      "icon": "landmark",
+      "sortOrder": 3
+    },
+    {
+      "id": "cmxnikhza0003wlnzq83mc4x6",
+      "name": "Family Holidays",
+      "slug": "family-holidays",
+      "type": "PACKAGE",
+      "description": "Trips everyone remembers.",
+      "icon": "users",
+      "sortOrder": 4
+    },
+    {
+      "id": "cmxnikhzb0004wlnzvzzvar8d",
+      "name": "Honeymoon Escapes",
+      "slug": "honeymoon-escapes",
+      "type": "PACKAGE",
+      "description": "Just the two of you.",
+      "icon": "heart",
+      "sortOrder": 5
+    },
+    {
+      "id": "cmxnikhzd0005wlnzl7pj0spw",
+      "name": "Wildlife & Nature",
+      "slug": "wildlife-nature",
+      "type": "PACKAGE",
+      "description": "Into the green wild.",
+      "icon": "paw-print",
+      "sortOrder": 6
+    },
+    {
+      "id": "cmxnikhze0006wlnzlr7ptwr9",
+      "name": "Wellness & Retreats",
+      "slug": "wellness-retreats",
+      "type": "PACKAGE",
+      "description": "Yoga, spa and stillness.",
+      "icon": "sparkles",
+      "sortOrder": 7
+    }
+  ],
+  "reviews": [
+    {
+      "id": "cmxnikir2006hwlnzfn2frlp0",
+      "userId": "cmxnikiqs006awlnze8yaysba",
+      "packageId": "cmxniki5s003hwlnzkxmwjd8y",
+      "destId": null,
+      "bookingId": null,
+      "rating": 5,
+      "title": "Flawless from start to finish",
+      "comment": "The houseboat night was the highlight — dinner as the canals slipped past, and the Munnar tea walk was genuinely special. Everything ran to time without feeling rushed.",
+      "status": "APPROVED",
+      "isSample": true,
+      "createdAt": "2026-12-14T16:55:39.758Z",
+      "updatedAt": "2026-12-14T16:55:39.758Z",
+      "user": {
+        "name": "Arjun Malhotra"
+      },
+      "package": {
+        "name": "Kerala Backwaters & Spice Trails",
+        "slug": "kerala-backwaters-spice-trails"
+      },
+      "dest": null
+    },
+    {
+      "id": "cmxnikir6006iwlnzn6tl4zfp",
+      "userId": "cmxnikiqs006awlnze8yaysba",
+      "packageId": null,
+      "destId": "cmxniki0p000gwlnz95izb3xz",
+      "bookingId": null,
+      "rating": 5,
+      "title": "Dal Lake at dawn",
+      "comment": "Woke up to mist over the shikaras. Gulmarg's gondola was worth every rupee. Sample itinerary suggestions from Voyara were spot on.",
+      "status": "APPROVED",
+      "isSample": true,
+      "createdAt": "2026-12-14T16:55:39.762Z",
+      "updatedAt": "2026-12-14T16:55:39.762Z",
+      "user": {
+        "name": "Arjun Malhotra"
+      },
+      "package": null,
+      "dest": {
+        "name": "Kashmir",
+        "slug": "kashmir"
+      }
+    },
+    {
+      "id": "cmxnikir9006jwlnzw3crljte",
+      "userId": "cmxnikiqu006bwlnz3h1qqgv7",
+      "packageId": "cmxniki7o005iwlnz1jbdgtc0",
+      "destId": null,
+      "bookingId": null,
+      "rating": 5,
+      "title": "Sakura season done right",
+      "comment": "Fushimi Inari at dawn before the crowds, tea ceremony in Gion, and the rail pass made every transfer effortless. The pocket Wi-Fi saved us daily.",
+      "status": "APPROVED",
+      "isSample": true,
+      "createdAt": "2026-12-14T16:55:39.765Z",
+      "updatedAt": "2026-12-14T16:55:39.765Z",
+      "user": {
+        "name": "Priya Nair"
+      },
+      "package": {
+        "name": "Japan Sakura & Temple Trail",
+        "slug": "japan-sakura-temple-trail"
+      },
+      "dest": null
+    },
+    {
+      "id": "cmxnikiri006nwlnzde1usvy8",
+      "userId": "cmxnikiqs006awlnze8yaysba",
+      "packageId": null,
+      "destId": "cmxniki11000jwlnzygepxwjv",
+      "bookingId": null,
+      "rating": 5,
+      "title": "Pangong is unreal",
+      "comment": "The colour of that lake at sunrise does not look real. Acclimatisation day made all the difference — no headache at Khardung La.",
+      "status": "APPROVED",
+      "isSample": true,
+      "createdAt": "2026-12-14T16:55:39.774Z",
+      "updatedAt": "2026-12-14T16:55:39.774Z",
+      "user": {
+        "name": "Arjun Malhotra"
+      },
+      "package": null,
+      "dest": {
+        "name": "Ladakh",
+        "slug": "ladakh"
+      }
+    },
+    {
+      "id": "cmxnikirm006owlnzvienojlj",
+      "userId": "cmxnikiqu006bwlnz3h1qqgv7",
+      "packageId": "cmxniki5z003uwlnzta8cugbz",
+      "destId": null,
+      "bookingId": null,
+      "rating": 5,
+      "title": "Perfect slow honeymoon",
+      "comment": "Marari's empty beach plus a private houseboat — exactly the quiet we wanted. The Ayurvedic massage on the last morning was a lovely touch.",
+      "status": "APPROVED",
+      "isSample": true,
+      "createdAt": "2026-12-14T16:55:39.778Z",
+      "updatedAt": "2026-12-14T16:55:39.778Z",
+      "user": {
+        "name": "Priya Nair"
+      },
+      "package": {
+        "name": "Alleppey Houseboat Honeymoon",
+        "slug": "alleppey-houseboat-honeymoon"
+      },
+      "dest": null
+    },
+    {
+      "id": "cmxnikirs006qwlnz23c4lss9",
+      "userId": "cmxnikiqu006bwlnz3h1qqgv7",
+      "packageId": null,
+      "destId": "cmxniki1h000pwlnz6n99ogri",
+      "bookingId": null,
+      "rating": 5,
+      "title": "Amber at sunrise",
+      "comment": "Reached Amber Fort at opening and had the courtyards almost to ourselves. The block-print workshop was a genuine highlight, not a tourist trap.",
+      "status": "APPROVED",
+      "isSample": true,
+      "createdAt": "2026-12-14T16:55:39.784Z",
+      "updatedAt": "2026-12-14T16:55:39.784Z",
+      "user": {
+        "name": "Priya Nair"
+      },
+      "package": null,
+      "dest": {
+        "name": "Jaipur",
+        "slug": "jaipur"
+      }
+    },
+    {
+      "id": "cmxnikirv006rwlnzpc3i8dkx",
+      "userId": "cmxnikiqs006awlnze8yaysba",
+      "packageId": null,
+      "destId": "cmxniki21000vwlnz09lkr222",
+      "bookingId": null,
+      "rating": 5,
+      "title": "Ubud to Seminyak",
+      "comment": "Split-stay worked perfectly — jungle villa first, beach hotel second. The cooking class with a Balinese family was the best meal of the trip.",
+      "status": "APPROVED",
+      "isSample": true,
+      "createdAt": "2026-12-14T16:55:39.787Z",
+      "updatedAt": "2026-12-14T16:55:39.787Z",
+      "user": {
+        "name": "Arjun Malhotra"
+      },
+      "package": null,
+      "dest": {
+        "name": "Bali",
+        "slug": "bali"
+      }
+    },
+    {
+      "id": "cmxnikirb006kwlnztcy442o5",
+      "userId": "cmxnikiqu006bwlnz3h1qqgv7",
+      "packageId": "cmxniki7a0054wlnz6w0926t8",
+      "destId": null,
+      "bookingId": null,
+      "rating": 4,
+      "title": "Postcard Switzerland",
+      "comment": "Jungfraujoch was breathtaking and the Glacier Express seats were perfectly arranged. Hotel in Interlaken was great; Zurich night felt a little short.",
+      "status": "APPROVED",
+      "isSample": true,
+      "createdAt": "2026-12-14T16:55:39.767Z",
+      "updatedAt": "2026-12-14T16:55:39.767Z",
+      "user": {
+        "name": "Priya Nair"
+      },
+      "package": {
+        "name": "Swiss Alps Lake & Rail Classic",
+        "slug": "swiss-alps-lake-rail-classic"
+      },
+      "dest": null
+    },
+    {
+      "id": "cmxnikire006lwlnzby0ci56g",
+      "userId": "cmxnikiqs006awlnze8yaysba",
+      "packageId": "cmxniki3e0017wlnzrhdgiv1k",
+      "destId": null,
+      "bookingId": null,
+      "rating": 4,
+      "title": "Great first Himalayan trek",
+      "comment": "Our leader kept the pace honest and the Solang snow-line views were unreal. Cottage camp was cosier than expected for the price.",
+      "status": "APPROVED",
+      "isSample": true,
+      "createdAt": "2026-12-14T16:55:39.770Z",
+      "updatedAt": "2026-12-14T16:55:39.770Z",
+      "user": {
+        "name": "Arjun Malhotra"
+      },
+      "package": {
+        "name": "Manali Snowline Trek & Solang Escape",
+        "slug": "manali-snowline-trek"
+      },
+      "dest": null
+    },
+    {
+      "id": "cmxnikirg006mwlnzh71lkbem",
+      "userId": "cmxnikiqu006bwlnz3h1qqgv7",
+      "packageId": null,
+      "destId": "cmxniki04000awlnzrkcp13cu",
+      "bookingId": null,
+      "rating": 4,
+      "title": "More than beaches",
+      "comment": "Loved the Fontainhas walk and the sunset cruise. Goa in the shoulder season means empty beaches — go in October.",
+      "status": "APPROVED",
+      "isSample": true,
+      "createdAt": "2026-12-14T16:55:39.772Z",
+      "updatedAt": "2026-12-14T16:55:39.772Z",
+      "user": {
+        "name": "Priya Nair"
+      },
+      "package": null,
+      "dest": {
+        "name": "Goa",
+        "slug": "goa"
+      }
+    },
+    {
+      "id": "cmxnikirp006pwlnzoca3sn4h",
+      "userId": "cmxnikiqs006awlnze8yaysba",
+      "packageId": "cmxniki6f004gwlnzhu91lmgp",
+      "destId": null,
+      "bookingId": null,
+      "rating": 4,
+      "title": "Rapids then stillness",
+      "comment": "The 16 km rafting run had proper rapids, and the sunrise yoga the next morning balanced it out. Beach camp bonfire was a great vibe.",
+      "status": "APPROVED",
+      "isSample": true,
+      "createdAt": "2026-12-14T16:55:39.781Z",
+      "updatedAt": "2026-12-14T16:55:39.781Z",
+      "user": {
+        "name": "Arjun Malhotra"
+      },
+      "package": {
+        "name": "Rishikesh Ganga Rafting & Yoga",
+        "slug": "rishikesh-rafting-yoga"
+      },
+      "dest": null
+    },
+    {
+      "id": "cmxnikirx006swlnzyno8tu40",
+      "userId": "cmxnikiqu006bwlnz3h1qqgv7",
+      "packageId": null,
+      "destId": "cmxniki350014wlnz7rq4zgxt",
+      "bookingId": null,
+      "rating": 4,
+      "title": "Phi Phi in a day",
+      "comment": "Maya Bay is crowded but Pileh lagoon made up for it. The street-food crawl in Bangkok on night one set the tone for the whole trip.",
+      "status": "APPROVED",
+      "isSample": true,
+      "createdAt": "2026-12-14T16:55:39.789Z",
+      "updatedAt": "2026-12-14T16:55:39.789Z",
+      "user": {
+        "name": "Priya Nair"
+      },
+      "package": null,
+      "dest": {
+        "name": "Thailand",
+        "slug": "thailand"
+      }
+    }
+  ]
+}

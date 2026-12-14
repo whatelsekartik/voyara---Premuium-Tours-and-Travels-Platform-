@@ -1,9 +1,12 @@
 # Voyara — Premium Travel & Tourism Booking Platform
 
-A complete full-stack demo platform for curated trips: browse destinations and
-packages, book with live seat counts, pay through a **fully simulated** demo
-checkout, download a PDF confirmation, manage everything from a user dashboard,
-and run operations from a role-protected admin console with analytics.
+This repository contains a full-stack local demo and a separate **backend-free
+static edition for Vercel**. The Vercel deployment serves only static HTML, CSS,
+JavaScript, local images and a bundled JSON catalogue—no database, API routes,
+serverless functions, auth service or secrets are required.
+
+The optional full-stack local demo also supports live seat counts, simulated
+checkout, PDF confirmations, dashboards and an admin console.
 
 > **Demo disclaimer** — Voyara is a demonstration build. All payments are
 > simulated on purpose: no payment gateway is integrated, no real card/UPI/NetBanking
@@ -12,6 +15,27 @@ and run operations from a role-protected admin console with analytics.
 > *demo*. Seeded reviews, coupons, bookings and profiles are marked as sample data.
 
 ---
+
+## Vercel deployment — no backend required
+
+`vercel.json` explicitly builds and publishes the static site in `static-site/`.
+Vercel runs only the dependency-free Node build script and uploads `dist/`; it
+does **not** deploy the Next.js API routes or start the full-stack application.
+There are no server functions, database connections, external auth services,
+API requests or required environment variables in this deployment.
+
+- The destination, package and sample-review catalogue is the committed
+  `static-site/data.json` snapshot; all photography and fonts are local files.
+- Search and sample interactions run in the browser. Profile, wishlist, contact
+  notes, reviews and demo bookings are stored only in that browser's
+  `localStorage` and do not sync between devices.
+- Checkout offers simulated outcomes only. No real reservation or payment is
+  made and no payment details are requested.
+- Build and preview locally with `npm run build:static` and
+  `npm run preview:static`. Neither command needs `.env`, PostgreSQL or
+  `node_modules`.
+- `npm run demo:export` is an optional maintainer tool to refresh the bundled
+  catalogue from the local seed database. Vercel never runs it.
 
 ## Stack
 
@@ -53,10 +77,11 @@ photography):
   detail pages, auth, booking/checkout and the customer dashboard all share
   the same dark system; forms stay fully usable.
 
-## Quick start
+## Local full-stack development (optional)
 
 ```bash
 npm install
+cp .env.example .env
 
 # 1. start the bundled PostgreSQL (cluster in var/, port 5433, db "voyara")
 npm run db:up
@@ -70,17 +95,21 @@ npm run dev          # development → http://localhost:3000
 npm run build && npm start   # production
 ```
 
-Environment is read from `.env` (see `.env.example`). Never commit real secrets;
-`.env.example` documents every variable.
+The committed `.env.example` contains safe **local-development defaults** for
+the optional full-stack app. Copy it to `.env` before starting local PostgreSQL.
+`.env` is ignored by Git. This file is **not used by the Vercel static build**.
 
 ### npm scripts
 
 | Script | Purpose |
 |--------|---------|
-| `npm run dev` / `build` / `start` / `lint` | Next.js workflows |
-| `npm run db:up` | Start the embedded PostgreSQL |
-| `npm run db:migrate` | Apply Prisma migrations (`prisma migrate deploy`) |
-| `npm run db:seed` | Seed demo categories, destinations, packages, users, reviews, coupons, bookings |
+| `npm run build:static` | Build the backend-free Vercel site into `dist/` |
+| `npm run preview:static` | Serve `dist/` locally without APIs or a database |
+| `npm run demo:export` | Optional: refresh `static-site/data.json` from the local database |
+| `npm run dev` / `build` / `start` / `lint` | Optional full-stack Next.js workflows |
+| `npm run db:up` | Start the embedded PostgreSQL for local full-stack development |
+| `npm run db:migrate` | Apply local Prisma migrations |
+| `npm run db:seed` | Seed demo categories, destinations, packages, users, reviews, coupons and bookings |
 | `npm run db:studio` | Prisma Studio |
 
 ## Demo credentials
@@ -93,7 +122,11 @@ Environment is read from `.env` (see `.env.example`). Never commit real secrets;
 
 The login form offers a one-click demo fill for these accounts.
 
-## Feature map
+## Optional full-stack feature map
+
+The sections below describe the local Next.js/PostgreSQL demo. Vercel publishes
+only the static edition described above; it intentionally replaces server
+accounts, persistence and APIs with browser-local demo interactions.
 
 **Public site** — cinematic home (hero, showcases, stats), explore with
 URL-driven search/filters/sort, destinations index + detail (map, attractions,
@@ -177,9 +210,11 @@ the payments API never reads card data. Exits non-zero on any failure.
 ## Project layout
 
 ```
-prisma/            schema, migrations, seed
-scripts/           start-db.mjs, acceptance.py
-src/app/(site)/    public pages (home, explore, destinations, packages,
+static-site/       backend-free Vercel frontend (HTML, CSS, JS, bundled JSON)
+scripts/           static build/preview, demo exporter, start-db, acceptance
+prisma/            schema, migrations, seed (optional local full-stack demo)
+src/app/(site)/    optional full-stack Next public pages (home, explore,
+                   destinations, packages,
                    booking, checkout, confirmation, about, contact, dashboard)
 src/app/(auth)/    login, register
 src/app/admin/     admin console pages (role-gated layout)
