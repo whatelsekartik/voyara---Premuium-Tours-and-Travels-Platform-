@@ -6,7 +6,11 @@
 export const env = {
   get databaseUrl() {
     const url = process.env.DATABASE_URL;
-    if (!url) throw new Error("DATABASE_URL is not set");
+    if (!url) {
+      throw new Error(
+        "DATABASE_URL is not set. Copy .env.example to .env for local development, or configure a PostgreSQL connection string in the deployment environment.",
+      );
+    }
     return url;
   },
   get authSecret() {
